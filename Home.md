@@ -2,8 +2,6 @@ We're a different type of technology shop, and this is why.
 
 ## How we started
 
-![](https://scontent-iad3-1.cdninstagram.com/vp/5443c2c448d333e196dfbabb6ef49c37/5CA109A0/t51.2885-15/e35/25010428_160468251382157_672007509598273536_n.jpg?_nc_ht=scontent-iad3-1.cdninstagram.com)
-
 Sanctuary Computer is an artful user interface studio on the Bowery in New York City. We partner with some of NYC’s best design shops and startups, employ modern technologies, share profit, learn together, and push each other to be better.
 
 I started the company in 2015, but it wasn't until January 2016 that Sebastian joined Sanctuary - we moved into [New Inc](http://www.newinc.org/) (the New Museum's Incubator space) alongside our buddies, [Playlab](http://www.playlab.org/), and started working with [Dame Products](https://www.dameproducts.com/) and [Dig Inn](https://itunes.apple.com/us/app/dig-inn/id900117346?mt=8). We grew organically from there through word of mouth, and we're happy to say that in the time we've been a company, we've never once needed to cold-pitch for work, or take investment.
@@ -55,5 +53,3 @@ As these secondary revenue streams materialize, we'll be establishing mechanisms
 We plan to continue always be improving our great work-life balance and happiness by keeping our management structure as light-weight as possible, in a support-like role (rather than middle-managey). As we create the financial confidence to do so, we plan to continue adding to the quality and quantity of benefits we can provide for the individual.
 
 This is a Sanctuary for creative people, and it always will be.
-
-![](https://scontent-iad3-1.cdninstagram.com/vp/293cb2203644117e7abceee7b4e2d51c/5C38E80C/t51.2885-15/e35/38097528_211840106345276_7598818081825095680_n.jpg)
