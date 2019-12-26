@@ -1,5 +1,5 @@
 - Benefits Overview
-- 100% Health Insurance
+- [100% Health Insurance](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#100-health-insurance)
 - [A Darn Good Vacation Policy](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#a-darn-good-vacation-policy)
   - 15 Days PTO
   - 12 Premium Fridays
