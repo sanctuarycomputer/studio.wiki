@@ -1,10 +1,18 @@
-## Starting Times
+- Daily Start Time
+- Monday Sprint Planning
+- Daily Standup at 11am
+- Friday Retrospective at 3pm
+- 80/20 Time after Retrospective
+- Premium Fridays
+- Keeping this place running
+
+## Daily Start Time
 
 At Sanctuary, you'll start between 9 and 11am, and finish 8 hours later (5 to 7pm). That window is designed to work for early risers and late sleepers alike, while giving everyone a 30 minute window to catch up on communication and life admin before our standup at 11:00am.
 
 **Just get here before 11am, and you're not late. Coming in after 11am should be a rare occurance.**
 
-## Sprint Planning on Mondays
+## Monday Sprint Planning
 
 On Mondays, we'll plan our sprint for the week, and update our clients of our progress.
 
@@ -14,11 +22,11 @@ We use [Zenhub](https://www.zenhub.com/) to move `13.5` story points into the `T
 We don't do standup on Monday, because Sprint Planning covers those bases.
 [/note]
 
-## Standups at 11:00am
+## Daily Standup at 11am
 
 Every day sans monday, we'll do Standup at 11:00am. We'll go clockwise around the circle and talk about what we did yesterday, and what we're planning to do today. It's a chance to ask for updates on any blockers, and lets everyone know what's being worked on!
 
-## Retrospective on Fridays at 3pm
+## Friday Retrospective at 3pm
 
 Around 3pm on Friday we'll do a retrospective. That's when we discuss our projects from a high level, and identify concerns that we need to solve for in the coming week. It's a chance to rest and reflect so we can go into the weekend relaxed.
 
