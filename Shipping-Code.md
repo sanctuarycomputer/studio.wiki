@@ -1,4 +1,4 @@
-- Write an RFC
+- [Write an RFC](https://github.com/sanctuarycomputer/studio/wiki/Shipping-Code#write-an-rfc)
 - Build a Zenhub Board
 - Setup Automated Testing & Deployments
 - Complete the Launch Checklist
