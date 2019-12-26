@@ -1,4 +1,4 @@
-[!asdf](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/BRAND/LOGOS/stack.svg)
+![asdf](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/BRAND/LOGOS/stack.svg)
 
 We're a different type of technology shop, and this is why.
 
