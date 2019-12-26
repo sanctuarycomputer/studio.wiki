@@ -46,3 +46,5 @@ This book makes a good case for how visualizing work (a practice we do in both o
 ### [Creativity Inc](https://www.goodreads.com/book/show/18077903-creativity-inc)
 
 ### [Wabi-Sabi for Artists, Designers, Poets and Philosophers](https://www.goodreads.com/book/show/42190.Wabi_Sabi)
+
+### [Hackers & Painters](https://www.goodreads.com/book/show/41793.Hackers_Painters)
