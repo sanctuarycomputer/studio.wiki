@@ -2,8 +2,6 @@
 
 Get setup with our tools and systems, and you'll be flying.
 
-![](https://scontent-iad3-1.cdninstagram.com/vp/0ebff53d0211226048ec46290dc6a4bc/5C36D945/t51.2885-15/e35/28153149_440323716401166_7690921606788415488_n.jpg)
-
 ## Tools
 
 We'd recommend you bring / install the following tools:
@@ -52,5 +50,3 @@ To get up and running on the admin side, you'll need the following:
 ## Your first PR
 
 We strive to help onboard new developers so quickly that they put up their first PR on their first day. If you pull that off, nice! If you don't - let us know what we can be doing better.
-
-![](https://scontent-iad3-1.cdninstagram.com/vp/b48c5cca9c5899b9a22831e207c6d044/5C223D19/t51.2885-15/e35/s1080x1080/25021644_364525024008478_1005662666758291456_n.jpg)
