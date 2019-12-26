@@ -32,15 +32,21 @@ All in, Sanctuary gives roughly ~35 paid days off a year.
 
 ### 15 Days PTO
 
-TODO
+We used to offer unlimited time off, until we started to notice that the more confident people at our company were taking a lot of time off, and the newer, less confident members were barely taking any time off at all.
 
-**You are, however, expected to take time off**. If you have not used at least 5 days PTO within the year, you'll be asked to take the end-of-year holiday early.
+In order to make this fairer across the board, we now offer 15 days PTO.
+
+#### Notes:
+- PTO doesn't stack year over year. Use it or lose it!
+- PTO must be scheduled 6 weeks in advance, via your [Justworks](https://justworks.com/) account
+- If you'd just like a single day off, 2 weeks notice will suffice, provided you don't have pre-existing work commitments (like calls or client meetings) that day
+- **You are expected to take time off**. If you have not used at least 5 days PTO within the year, you'll be asked to take the end-of-year holiday early.
 
 ### 12 Premium Fridays
 
-At Sanctuary we take the last Friday of every month off. We find that reseted, and refreshed developers create better products. Plus, it gives you a chance to camp or hike, and get out of this city, or even work on side projects or freelance in a calm, easy way!
+At Sanctuary we take the last Friday of every month off. We find that rested, refreshed humans create better work. Plus, it gives a chance to camp or hike, and get out of this city, or even work on side projects or freelance in a calm, easy way!
 
-**We like to say it's an extra 12 long weekends every year.**
+We like to say it's an extra 12 long weekends every year.
 
 [You can read a bit more about Premium Friday here.](https://medium.com/sanctuary-computer-inc/12-extra-long-weekends-for-sanctuary-de46ed4c3f85)
 
@@ -55,6 +61,7 @@ For every three years you've been at the company, you're eligible for the Sanctu
 - 12 weeks working 20hrs a week (remote)
 
 ### Notes:
+- Sabbaticals do not count toward your PTO balance
 - You need to give 3 full months notice
 - You can not go on sabbatical during another team members sabbatical
 - Sabbaticals "do not stack"
