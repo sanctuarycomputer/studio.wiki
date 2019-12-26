@@ -1,7 +1,7 @@
 - [Write an RFC](https://github.com/sanctuarycomputer/studio/wiki/Shipping-Code#write-an-rfc)
 - Build a Zenhub Board
 - Setup Automated Testing & Deployments
-- Complete the Launch Checklist
+- [Complete the Launch Checklist](https://github.com/sanctuarycomputer/studio/wiki/Shipping-Code#complete-the-launch-checklist)
 - Handoff an Operator Manual
 - Code Best Practices
 
