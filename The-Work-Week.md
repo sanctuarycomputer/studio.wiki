@@ -1,5 +1,8 @@
 - [Daily Start Time](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#daily-start-time)
 - [Monday Sprint Planning](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#monday-sprint-planning)
+  - Before coming to Sprint Planning
+  - During the Planning Session
+  - Post Sprint Planning
 - [Daily Standup at 11am](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#daily-standup-at-11am)
 - [Friday Retrospective at 3pm](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#friday-retrospective-at-3pm)
 - [80/20 Time after Retrospective](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#8020-time-after-retrospective)
