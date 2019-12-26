@@ -65,20 +65,6 @@ requirements we need to meet to ensure the process goes smoothly. This
 documentation is designed to serve as a sort of checklist to meet for 
 shipping!
 
-### Asset Guidelines & Populating Content
-
-It's impossible to launch a website until your client has prepared their
-content. When your CMS is starting to mature, and you have a good idea of 
-the required assets sizes & aspect ratios, you'll want to provide your
-client with an Asset Guidelines document.
-
-Around 30% of the way through your project, ask your project manager 
-to set up an Asset Guidelines google doc, and work with them to pick 
-through the designs, and identify all of the asset buckets. Hand this
-over to your client, and give them a hard deadline for when it's due.
-This deadline is different for every project: if there's a lot of content,
-We'd suggest telling them it should be done 60% point.
-
 ### Operator Manuals & Populating Content
 
 Hopefully, by this point your client has been preparing their content
