@@ -28,7 +28,7 @@ You'll notice in the "Employee Only" column of our Justwork Benefits Overview, t
 
 ## A Darn Good Vacation Policy
 
->> All in, Sanctuary gives roughly ~35 paid days off a year.
+All in, Sanctuary gives roughly ~35 paid days off a year.
 
 ### 15 Days PTO
 
@@ -46,7 +46,7 @@ In order to make this fairer across the board, we now offer 15 days PTO.
 
 At Sanctuary we take the last Friday of every month off. We find that rested, refreshed humans create better work. Plus, it gives a chance to camp or hike, and get out of this city, or even work on side projects or freelance in a calm, easy way!
 
-We like to say it's an extra 12 long weekends every year.
+> We like to say it's an extra 12 long weekends every year.
 
 - [Read more here](https://medium.com/sanctuary-computer-inc/12-extra-long-weekends-for-sanctuary-de46ed4c3f85)
 
