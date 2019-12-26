@@ -53,11 +53,19 @@ At the time of writing, Sanctuary's longer term goals are as follows (and not li
 Taken directly from the [Rails Doctrine](https://rubyonrails.org/doctrine/):
 
 ```
-With so many controversial ideas to its credit, Rails could quickly become an insular group of ideological hermits, if we required everyone to exhibit complete deference to all tenets, all the time. So we don’t!
+With so many controversial ideas to its credit, 
+Rails could quickly become an insular group of 
+ideological hermits, if we required everyone to
+exhibit complete deference to all tenets, all 
+the time. So we don’t!
 ```
 
 ```
-We need disagreement. We need dialects. We need diversity of thought and people. It’s in this melting pot of ideas we’ll get the best commons for all to share. Lots of people chipping in their two cents, in code or considered argument.
+We need disagreement. We need dialects. We need
+diversity of thought and people. It’s in this 
+melting pot of ideas we’ll get the best commons 
+for all to share. Lots of people chipping in their
+two cents, in code or considered argument.
 ```
 
 We are proud of sharing ideas and suggestions openly, particularly when they are uncomfortable, and when hearing new suggestions from others, *choose to receive the idea with an open mind everytime*. Diversity of ideas, thoughts and people is a sign of a healthy studio, and any behavior that discourages the like **will not be tolerated**.
