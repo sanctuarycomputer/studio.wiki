@@ -1,7 +1,3 @@
-# Getting Paid
-
-Our offering is designed to give our team more control over how much money we make.
-
 ![](http://swirls.sanctuary.computer/images/contact/contact-2.jpg)
 *Axe throwing in Toronto with [Playlab](http://www.playlab.org/)*
 
