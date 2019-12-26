@@ -6,21 +6,11 @@ Our company runs on Justworks, you you can see an overview of our benefits [here
 
 ## 100% Health Insurance Coverage
 
-In the USA, your employer is only responsible to cover 50% of an employee's health insurance cost. The remainder of the cost is passed on to the employee, and comes out of their paycheck every month. We don't think this is ethical, so as of September 2018, we're commited to covering at least one (1x) of our four offered health insurance plans in full.
+In the USA, your employer is only responsible to cover 50% of an employee's health insurance cost. The remainder of the cost is passed on to the employee, and comes out of their paycheck every month. We don't think this is ethical, so as of September 2018, we're committed to covering at least one (1x) of our four offered health insurance plans in full.
 
 You'll notice in the "Employee Only" column of our Justwork Benefits Overview, there are 3 plans offered at $0.00 employee contribution 😃
 
-As of September 2018, the Healthcare plans we offer are:
-- Aetna x Justworks B3
-- Aetna x Justworks C3
-- Aetna x Justworks G1
-- Aetna x Justworks A3 (requires $57.32 employee contribution per month)
-
 [You can read more on our commitment to Healthcare here.](https://medium.com/sanctuary-computer-inc/we-provide-100-healthcare-coverage-391f3a121164)
-
-[note]
-We believe Health Care is a human right, so at Sanctuary, we will always offer at least one tier of health insurance covered entirely by the company.
-[/note]
 
 ![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/M4A/image-shirt-detail-4.jpg)
 
