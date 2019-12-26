@@ -4,8 +4,6 @@
 
 ![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/Neon_Wide_2.jpg)
 
-We're a different type of technology shop, and this is why.
-
 ## How we started
 
 Sanctuary Computer is an artful user interface studio on the Bowery in New York City. We partner with some of NYC’s best design shops and startups, employ modern technologies, share profit, learn together, and push each other to be better.
