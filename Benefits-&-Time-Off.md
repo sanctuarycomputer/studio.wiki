@@ -7,7 +7,7 @@
 - The Sanctuary Sabbatical
 - Profit Sharing
 - Optional 401k
-- Misc Benefits
+- Miscellaneous Benefits
 
 ![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/iz-n-sodell.JPG)
 
@@ -47,6 +47,17 @@ At Sanctuary we take the last Friday of every month off. We find that reseted, a
 In addition to our 15 days PTO, and 12 extra long weekends, we also close the office during the week of Christmas, until the week following New Years. Depending on the calendar, this is up to 10 extra paid days off.
 
 All in, Sanctuary gives around ~35 paid days off a year.
+
+## The Sanctuary Sabbatical
+
+For every three years you've been at the company, you're eligible for the Sanctuary sabbatical. That means either:
+- 6 weeks paid time off
+- 12 weeks working 20hrs a week (remote)
+
+### Notes:
+- You need to give 3 full months notice
+- You can not go on sabbatical during another team members sabbatical
+- Sabbaticals "do not stack"
 
 ## Profit Sharing
 
