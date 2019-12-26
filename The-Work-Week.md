@@ -19,22 +19,20 @@ At Sanctuary, you'll start between 8 and 11am, and finish 8 hours later (4 to 7p
 
 On Mondays, we'll plan our sprint for the week, and update our clients of our progress.
 
-We use [Zenhub](https://www.zenhub.com/) to move `13.5` story points into the `To Do` column of our board, and sum up last week's progress for the client. We'll use the opportunity to ask the client any outstanding questions, too.
-
 > **Note: We don't do standup on Monday, because Sprint Planning covers those bases.**
 
-### Before coming to Sprint Planning
+#### Before coming to Sprint Planning
 - [ ] Developers update tickets in Zenhub to reflect the current status from the previous week
 
-### During the Planning Session
+#### During the Planning Session
 - [ ] Review last week's leftover tickets & the current project burndown
 - [ ] Fill in the internal project Post Partum
 - [ ] Drag tickets into the TODO column, so that there are ~13 points per developer
 - [ ] Developers slack the Product Owner a short paragraph describing what you did last week, and what you're planning to do this week
 - [ ] Product Owner updates Harvest Forecast, our internal Project Tracker, and the Whiteboard countdown
 
-### Post Sprint Planning
-- [ ] Product Owner sends our "weekly ship" emails to the Client
+#### Post Sprint Planning
+- [ ] Product Owner sends our "weekly ship" emails to the Client, making sure to proactively followup on any outstanding needs
 
 ## Daily Standup at 11am
 
