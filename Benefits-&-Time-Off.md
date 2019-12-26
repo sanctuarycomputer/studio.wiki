@@ -1,13 +1,13 @@
-- Benefits Overview
+- [Benefits Overview](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#benefits-overview)
 - [100% Health Insurance](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#100-health-insurance)
 - [A Darn Good Vacation Policy](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#a-darn-good-vacation-policy)
   - 15 Days PTO
   - 12 Premium Fridays
   - Office Closed EOY
-- The Sanctuary Sabbatical
-- Profit Sharing
-- Optional 401k
-- Miscellaneous Benefits
+- [The Sanctuary Sabbatical](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#the-sanctuary-sabbatical)
+- [Profit Share](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#profit-share)
+- [Optional 401k](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#optional-401k)
+- [Miscellaneous Benefits](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#miscellaneous-benefits)
 
 ![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/iz-n-sodell.JPG)
 
@@ -66,7 +66,7 @@ For every three years you've been at the company, you're eligible for the Sanctu
 - You can not go on sabbatical during another team members sabbatical
 - Sabbaticals "do not stack"
 
-## Profit Sharing
+## Profit Share
 
 We share profit in a generous and egalitarian way.
 
