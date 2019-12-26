@@ -4,4 +4,4 @@
 - The Work Week
 - Getting Paid
 - Quality & Hospitality
-- Recommended Reading
+- [Recommended Reading](https://github.com/sanctuarycomputer/studio/wiki/Recommended-Reading)
