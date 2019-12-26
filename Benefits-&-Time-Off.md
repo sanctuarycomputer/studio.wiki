@@ -1,6 +1,6 @@
 - Benefits Overview
 - 100% Health Insurance
-- A Darn Good Vacation Policy
+- [A Darn Good Vacation Policy](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#a-darn-good-vacation-policy)
   - 15 Days PTO
   - 12 Premium Fridays
   - Office Closed EOY
