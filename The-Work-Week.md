@@ -9,7 +9,7 @@
 - [Premium Fridays](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#premium-fridays)
 - [Keeping this place running](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#keeping-this-place-running)
 
-![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/sohee_fishing.jpg)
+![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/sodell3d.png)
 
 ## Daily Start Time
 
