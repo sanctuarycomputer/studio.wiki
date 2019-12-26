@@ -9,6 +9,8 @@
 - [Premium Fridays](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#premium-fridays)
 - [Keeping this place running](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#keeping-this-place-running)
 
+![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/sohee-fishing.jpg)
+
 ## Daily Start Time
 
 At Sanctuary, you'll start between 8 and 11am, and finish 8 hours later (4 to 7pm, 8 hours after you arrived). That window is designed to work for early risers and late sleepers alike.
