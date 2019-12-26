@@ -1,4 +1,4 @@
-![Gang](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/Neon_Wide_2.jpg)
+![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/Neon_Wide_2.jpg)
 
 We're a different type of technology shop, and this is why.
 
@@ -55,3 +55,5 @@ As these secondary revenue streams materialize, we'll be establishing mechanisms
 We plan to continue always be improving our great work-life balance and happiness by keeping our management structure as light-weight as possible, in a support-like role (rather than middle-managey). As we create the financial confidence to do so, we plan to continue adding to the quality and quantity of benefits we can provide for the individual.
 
 This is a Sanctuary for creative people, and it always will be.
+
+![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/texico.jpg)
