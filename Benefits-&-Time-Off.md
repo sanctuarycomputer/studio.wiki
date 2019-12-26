@@ -21,7 +21,8 @@ In the USA, your employer is only responsible to cover 50% of an employee's heal
 
 You'll notice in the "Employee Only" column of our Justwork Benefits Overview, there are 3 plans offered at $0.00 employee contribution 😃
 
-[You can read more on our commitment to Healthcare here.](https://medium.com/sanctuary-computer-inc/we-provide-100-healthcare-coverage-391f3a121164)
+- [Buy our sweater](https://m4a.sanctuary.computer/)
+- [Read more here](https://medium.com/sanctuary-computer-inc/we-provide-100-healthcare-coverage-391f3a121164)
 
 ![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/M4A/image-shirt-detail-4.jpg)
 
