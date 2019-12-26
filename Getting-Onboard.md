@@ -1,3 +1,6 @@
+![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/83590025.JPG)
+
+
 ## Tools
 
 We'd recommend you bring / install the following tools:
