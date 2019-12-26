@@ -150,13 +150,3 @@ Clients are never sold "snake oil", work product is never over-complicated or ov
 Our client language is one of empathy, never assuming understanding, and using layman-friendly metaphors in place of technical jargon. If a client can't understand our proposal, it's likely too complicated a solution for their problem.
 
 Client quotations are detailed, fair and transparent. There are no "magic numbers" or made up prices. Quotation phases are considered a collaborative process with the client.
-
-## Recommended Reading
-
-- [Rework by Jason Fried and DHH](https://www.amazon.com/Rework-Jason-Fried/dp/0307463745)
-- [Let My People Go Surfing by Yvon Chouinard](https://www.amazon.com/Let-People-Surfing-Education-Businessman-Including/dp/0143109677/)
-- [Creativity Inc by Ed Catmull](https://www.penguinrandomhouse.com/books/216369/creativity-inc-by-ed-catmull-with-amy-wallace/)
-- [Setting the Table by Danny Meyer](https://www.amazon.com/Setting-Table-Transforming-Hospitality-Business/dp/0060742763)
-- [Intercom on Starting Up](https://www.intercom.com/books/starting-up)
-- [The Rails Doctrine](https://rubyonrails.org/doctrine/)
-- [Wabi-Sabi for Artists, Designers, Poets and Philosophers by Leonard Koren](https://www.amazon.com/Wabi-Sabi-Artists-Designers-Poets-Philosophers/dp/0981484603)
