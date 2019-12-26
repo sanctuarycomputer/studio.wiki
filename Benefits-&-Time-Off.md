@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/sohee_fishing.jpg)
+![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/iz-n-sodell.JPG)
 
 ## Benefits Overview
 
@@ -61,5 +61,3 @@ Employee Optional (requires contribution):
 - MetLife [Supplemental Life Insurance](https://help.justworks.com/hc/en-us/articles/360004481152-Supplemental-Life-Insurance)
 - MetLife [Voluntary Long-term Disability Insurance](https://help.justworks.com/hc/en-us/articles/360004481212-Voluntary-Long-term-Disability-Insurance)
 - MetLife [Voluntary Short-term Disability Insurance](https://help.justworks.com/hc/en-us/articles/360004530491-Voluntary-Short-term-Disability-Insurance)
-
-![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/iz-n-sodell.JPG)
