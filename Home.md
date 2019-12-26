@@ -1,4 +1,4 @@
-![asdf](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/BRAND/LOGOS/stack.svg)
+![Gang](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/Neon_Wide_2.jpg)
 
 We're a different type of technology shop, and this is why.
 
