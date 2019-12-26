@@ -56,4 +56,4 @@ We plan to continue always be improving our great work-life balance and happines
 
 This is a Sanctuary for creative people, and it always will be.
 
-![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/texico.jpg)
+![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/NEW_MEXICO/texico.jpg)
