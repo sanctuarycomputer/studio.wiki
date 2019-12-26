@@ -4,6 +4,6 @@
 - [The Work Week](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week)
 - Shipping Code
 - [Benefits & Time Off](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off)
-- Getting Paid
+- [Getting Paid](https://github.com/sanctuarycomputer/studio/wiki/Getting-Paid)
 - Quality & Hospitality
 - [Recommended Reading](https://github.com/sanctuarycomputer/studio/wiki/Recommended-Reading)
