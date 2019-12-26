@@ -17,7 +17,7 @@ We'd recommend you bring / install the following tools:
 
 For the devs, here's a few extras:
 - [Zenhub's Chrome Extension](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd?hl=en-US)
-- A text editor setup for soft tabs (2x spaces when you hit `Tab`)
+- A text editor setup for soft tabs (2x spaces when you hit `Tab`, we recommend [VSCode](https://code.visualstudio.com/))
 - A terminal (we recommend [iTerm2](https://www.iterm2.com/))
 - A Ruby version manager ([asdf](https://github.com/asdf-vm/asdf) or [RVM](https://rvm.io/))
 - A Node version manager ([asdf](https://github.com/asdf-vm/asdf) or [n](https://github.com/tj/n))
