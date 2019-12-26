@@ -1,16 +1,8 @@
-# The Work Week
-
-Sanctuary ebbs and flows with the tides of a weekly sprint. Here's how it works.
-
-![](https://scontent-iad3-1.cdninstagram.com/vp/cd74792d3f902037b62c9ac2562f4acc/5C9B49D7/t51.2885-15/e35/42712476_2225052431099702_3929194680242805040_n.jpg?_nc_ht=scontent-iad3-1.cdninstagram.com)
-
 ## Starting Times
 
 At Sanctuary, you'll start between 9 and 11am, and finish 8 hours later (5 to 7pm). That window is designed to work for early risers and late sleepers alike, while giving everyone a 30 minute window to catch up on communication and life admin before our standup at 11:00am.
 
-[note]
-Just get here before 11am, and you're not late. Coming in after 11am should be a rare occurance.
-[/note]
+**Just get here before 11am, and you're not late. Coming in after 11am should be a rare occurance.**
 
 ## Sprint Planning on Mondays
 
@@ -45,7 +37,7 @@ In the spirit of [Yvon Chouinard's "Let My People Go Surfing"](https://www.patag
 Our cleaner comes every couple of weeks, so in order to keep the workplace nice a slick, please remember to do the following stuff:
 
 - Wipe down tables if you make a mess
-- If you recieve packages, break down cardboard boxes and place next to the fridge 
+- If you receive packages, break down cardboard boxes and place next to the fridge 
 - Please be diligent about recycling - cans, plastic or glass go in the right side of the bin
 - If the dishwasher is cracked open, it's dirty, so use it! If it's closed shut, it's just finished cleaning, so please empty it.
 - If you use the last paper towel or toilet tissue, please replace the roll!
