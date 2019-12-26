@@ -1,7 +1,12 @@
 The [dogma](https://en.wikipedia.org/wiki/Dogma_(film)) of sanctucompu
 
 - [High Level](https://github.com/sanctuarycomputer/studio/wiki/Dogma#high-level)
-- [Inspirations & Reactions]
+- [Inspirations & Reactions](https://github.com/sanctuarycomputer/studio/wiki/Dogma#inspirations--reactions)
+- [Candor & Diversity of Ideas](https://github.com/sanctuarycomputer/studio/wiki/Dogma#candor--diversity-of-ideas)
+- [Transparency & Generosity](https://github.com/sanctuarycomputer/studio/wiki/Dogma#transparency--generosity)
+- [Work Life Balance & Mental Clarity](https://github.com/sanctuarycomputer/studio/wiki/Dogma#work-life-balance--mental-clarity)
+- [Code Culture](https://github.com/sanctuarycomputer/studio/wiki/Dogma#code-culture)
+- [Hospitality before Technicality](https://github.com/sanctuarycomputer/studio/wiki/Dogma#hospitality-before-technicality)
 
 ![dogma](http://i.giphy.com/hyjJ2rylpztrG.gif)
 
