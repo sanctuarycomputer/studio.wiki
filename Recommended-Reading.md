@@ -9,6 +9,10 @@ This is a collection of material and inspiration we find applicable to our work 
 
 ## Business + Strategy
 
+### [Rework](https://www.goodreads.com/book/show/6732019-rework)
+
+### [Let My People Go Surfing](https://www.goodreads.com/book/show/22155.Let_My_People_Go_Surfing)
+
 ### [Shape Up: Stop Running in Circles and Ship Work that Matters](https://basecamp.com/shapeup)
 
 How [Basecamp](https://basecamp.com) does product development. It's great inspiration for finding ways to address the risks and unknowns at each stage of the product development process.
@@ -16,6 +20,10 @@ How [Basecamp](https://basecamp.com) does product development. It's great inspir
 ### [The Art of Client Service](https://www.goodreads.com/book/show/2184511.The_Art_of_Client_Service_Revised_and_Updated_Edition)
 
 Written from an advertising & marketing perspective, but most of its practices are pretty timeless. Less about business and strategy and more for anyone who works directly with clients. 
+
+### [Setting the Table](https://www.goodreads.com/book/show/213280.Setting_the_Table)
+
+### [Intercom on Starting Up](https://www.intercom.com/books/starting-up)
 
 ## Design + Design Systems
 
@@ -25,7 +33,7 @@ Why design systems are important, how to create and maintain them, and how to ac
 
 ## Software Engineering + Computer Science
 
-- 
+### [The Rails Doctrine](https://rubyonrails.org/doctrine/)
 
 ## Ways of Working
 
@@ -35,4 +43,6 @@ This book makes a good case for how visualizing work (a practice we do in both o
 
 ## Art + Culture
 
-- 
+### [Creativity Inc](https://www.goodreads.com/book/show/18077903-creativity-inc)
+
+### [Wabi-Sabi for Artists, Designers, Poets and Philosophers](https://www.goodreads.com/book/show/42190.Wabi_Sabi)
