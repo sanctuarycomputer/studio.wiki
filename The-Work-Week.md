@@ -1,10 +1,10 @@
-- Daily Start Time
-- Monday Sprint Planning
-- Daily Standup at 11am
-- Friday Retrospective at 3pm
-- 80/20 Time after Retrospective
-- Premium Fridays
-- Keeping this place running
+- [Daily Start Time](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#daily-start-time)
+- [Monday Sprint Planning](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#monday-sprint-planning)
+- [Daily Standup at 11am](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#daily-standup-at-11am)
+- [Friday Retrospective at 3pm](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#friday-retrospective-at-3pm)
+- [80/20 Time after Retrospective](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#8020-time-after-retrospective)
+- [Premium Fridays](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#premium-fridays)
+- [Keeping this place running](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#keeping-this-place-running)
 
 ## Daily Start Time
 
