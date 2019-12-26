@@ -1,6 +1,6 @@
 - [Who We Are](https://github.com/sanctuarycomputer/studio/wiki)
 - [Dogma](https://github.com/sanctuarycomputer/studio/wiki/Dogma)
-- Getting Onboard
+- [Getting Onboard](https://github.com/sanctuarycomputer/studio/wiki/Getting-Onboard)
 - The Work Week
 - Shipping Code
 - Getting Paid
