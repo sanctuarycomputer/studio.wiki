@@ -26,9 +26,9 @@ Love enters through the eyes, and our customers love our work.
 
 We go to great lengths to show our clients that we really, really care about their project. Our quotations are fair and transparent, our communication is fluid and careful, and we're compromising on everything except quality. We use friendly metaphors to explain the complicated, and take special care to set expectations early on.
 
-[note]
-Put simply, we care about, and optimize for the client's experience in working with us, much like we'd optimize the UX of an app or website. It's different every time, and needs special attention. In a world where agencies treat clients as "other", it's a powerful point of difference.
-[/note]
+We care deeply about, and optimize for the client's experience in working with us, much like we'd optimize an app or website. It's a bit different every time, and needs special care and attention. 
+
+**In a world where agencies treat clients as "other", it's a powerful point of difference.**
 
 ### Makers deserve Sanctuary
 
