@@ -1,7 +1,6 @@
 This company is designed interlock nicely with your life.
 
-![](https://scontent-iad3-1.cdninstagram.com/vp/c1690ae058b441fedd84fa22486ae8a0/5C1A1327/t51.2885-15/e35/39318395_467220257114503_567281762014882014_n.jpg)
-*Sohee fishing at [Likeminds](http://www.likeminds.camp/)*
+![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/sohee_fishing.jpg)
 
 ## Benefits Overview
 
@@ -73,5 +72,4 @@ Employee Optional (requires contribution):
 - MetLife [Voluntary Long-term Disability Insurance](https://help.justworks.com/hc/en-us/articles/360004481212-Voluntary-Long-term-Disability-Insurance)
 - MetLife [Voluntary Short-term Disability Insurance](https://help.justworks.com/hc/en-us/articles/360004530491-Voluntary-Short-term-Disability-Insurance)
 
-![](https://scontent-iad3-1.cdninstagram.com/vp/716b4b315986d0013c6609bf8cf0a8fc/5C1A803E/t51.2885-15/e35/29740497_262811170927302_2041873739380948992_n.jpg)
-*The Gang does Amsterdam*
+![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/iz-n-sodell.JPG)
