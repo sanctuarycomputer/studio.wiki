@@ -8,9 +8,9 @@
 
 ## Daily Start Time
 
-At Sanctuary, you'll start between 9 and 11am, and finish 8 hours later (5 to 7pm). That window is designed to work for early risers and late sleepers alike, while giving everyone a 30 minute window to catch up on communication and life admin before our standup at 11:00am.
+At Sanctuary, you'll start between 8 and 11am, and finish 8 hours later (4 to 7pm, 8 hours after you arrived). That window is designed to work for early risers and late sleepers alike.
 
-**Just get here before 11am, and you're not late. Coming in after 11am should be a rare occurance.**
+**Just get here before 11am, and you're not late. Coming in after 11am should be a rare occurrence, and even in those cases you're required to do a full 8 hours.**
 
 ## Monday Sprint Planning
 
@@ -18,9 +18,20 @@ On Mondays, we'll plan our sprint for the week, and update our clients of our pr
 
 We use [Zenhub](https://www.zenhub.com/) to move `13.5` story points into the `To Do` column of our board, and sum up last week's progress for the client. We'll use the opportunity to ask the client any outstanding questions, too.
 
-[note]
-We don't do standup on Monday, because Sprint Planning covers those bases.
-[/note]
+> **Note: We don't do standup on Monday, because Sprint Planning covers those bases.**
+
+### Before coming to Sprint Planning
+- [ ] Developers update tickets in Zenhub to reflect the current status from the previous week
+
+### During the Planning Session
+- [ ] Review last week's leftover tickets & the current project burndown
+- [ ] Fill in the internal project Post Partum
+- [ ] Drag tickets into the TODO column, so that there are ~13 points per developer
+- [ ] Developers slack the Product Owner a short paragraph describing what you did last week, and what you're planning to do this week
+- [ ] Product Owner updates Harvest Forecast, our internal Project Tracker, and the Whiteboard countdown
+
+### Post Sprint Planning
+- [ ] Product Owner sends our "weekly ship" emails to the Client
 
 ## Daily Standup at 11am
 
