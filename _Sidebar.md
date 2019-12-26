@@ -2,6 +2,7 @@
 - [Dogma](https://github.com/sanctuarycomputer/studio/wiki/Dogma)
 - Getting Onboard
 - The Work Week
+- Shipping Code
 - Getting Paid
 - Quality & Hospitality
 - [Recommended Reading](https://github.com/sanctuarycomputer/studio/wiki/Recommended-Reading)
