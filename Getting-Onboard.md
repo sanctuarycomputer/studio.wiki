@@ -1,7 +1,3 @@
-# Getting Onboard
-
-Get setup with our tools and systems, and you'll be flying.
-
 ## Tools
 
 We'd recommend you bring / install the following tools:
