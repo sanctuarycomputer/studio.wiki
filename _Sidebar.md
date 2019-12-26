@@ -1,4 +1,4 @@
-- Who We Are
+- [Who We Are](https://github.com/sanctuarycomputer/studio/wiki)
 - Dogma
 - Getting Onboard
 - The Work Week
