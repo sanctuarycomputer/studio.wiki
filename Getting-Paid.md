@@ -1,5 +1,4 @@
-![](http://swirls.sanctuary.computer/images/contact/contact-2.jpg)
-*Axe throwing in Toronto with [Playlab](http://www.playlab.org/)*
+![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/sohee_fishing.jpg)
 
 ## Sharing Profit
 
