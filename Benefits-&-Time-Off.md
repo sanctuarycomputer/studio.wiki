@@ -52,7 +52,9 @@ At Sanctuary we take the last Friday of every month off. We find that rested, re
 
 ### Office Closed EOY
 
-In addition to our 15 days PTO, and 12 extra long weekends, we also close the office during the week of Christmas, until the week following New Years. Depending on the calendar, this is up to 10 extra paid days off.
+In addition to our 15 days PTO, and 12 extra long weekends, we also close the office during the week of Christmas, until the week following New Years. 
+
+> Depending on the calendar year, this can be up 10 extra days PTO.
 
 ## The Sanctuary Sabbatical
 
