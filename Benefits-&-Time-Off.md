@@ -16,21 +16,30 @@ You'll notice in the "Employee Only" column of our Justwork Benefits Overview, t
 
 ## Premium Fridays
 
+
+
+
+## A Damn Good Vacation Policy
+
+### 15 Days PTO
+
+TODO
+
+**You are, however, expected to take time off**. If you have not used at least 5 days PTO within the year, you'll be asked to take the end-of-year holiday early.
+
+### 12 Premium Fridays
+
 At Sanctuary we take the last Friday of every month off. We find that reseted, and refreshed developers create better products. Plus, it gives you a chance to camp or hike, and get out of this city, or even work on side projects or freelance in a calm, easy way!
+
+**We like to say it's an extra 12 long weekends every year.**
 
 [You can read a bit more about Premium Friday here.](https://medium.com/sanctuary-computer-inc/12-extra-long-weekends-for-sanctuary-de46ed4c3f85)
 
-[note]
-We like to say it's an extra 12 long weekends every year.
-[/note]
+### We're closed between Christmas & New Years
 
-## Untracked Vacations
+In addition to our 15 days PTO, and 12 extra long weekends, we also close the office during the week of Christmas, until the week following New Years. Depending on the calendar, this is up to 10 extra paid days off.
 
-There's something off about being given an allotment of days per year to live your life. We make a point of not tracking vacations - instead, you're expected to give at least around six weeks notice (more is better), and to use the policy within reason. We're all responsible humans, so we see no point in tracking days off.
-
-[note]
-**You are, however, expected to take time off**. At a minimum, you're expected to take *at least* 10 days off, in addition to Christmas, New Years and public holidays.
-[/note]
+All in, Sanctuary gives around ~35 paid days off a year.
 
 ## Optional 401k
 
