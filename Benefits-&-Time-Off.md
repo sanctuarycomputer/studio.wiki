@@ -28,7 +28,7 @@ You'll notice in the "Employee Only" column of our Justwork Benefits Overview, t
 
 ## A Darn Good Vacation Policy
 
-All in, Sanctuary gives roughly ~35 paid days off a year.
+>> All in, Sanctuary gives roughly ~35 paid days off a year.
 
 ### 15 Days PTO
 
