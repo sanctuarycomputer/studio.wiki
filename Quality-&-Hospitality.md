@@ -1,9 +1,4 @@
-# Quality and Hospitality
-
 Technology companies aren't always that friendly. We're here to change that!
-
-![](https://scontent-iad3-1.cdninstagram.com/vp/01ab5fece7d59c7716c04ff28fa0577c/5C932163/t51.2885-15/e35/28763913_1883783524966257_3362040866767110144_n.jpg?_nc_ht=scontent-iad3-1.cdninstagram.com)
-*A boy and his bread (1/2)*
 
 ## The Big Reveal
 
