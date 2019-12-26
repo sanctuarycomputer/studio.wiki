@@ -1,10 +1,21 @@
+- Benefits Overview
+- 100% Health Insurance
+- A Darn Good Vacation Policy
+  - 15 Days PTO
+  - 12 Premium Fridays
+  - Office Closed EOY
+- The Sanctuary Sabbatical
+- Profit Sharing
+- Optional 401k
+- Misc Benefits
+
 ![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/iz-n-sodell.JPG)
 
 ## Benefits Overview
 
 Our company runs on Justworks, you you can see an overview of our benefits [here](https://secure.justworks.com/benefits/company_benefits_overviews/23d5c360-dcdd-46ef-9219-b7eb9b4c4034/show).
 
-## 100% Health Insurance Coverage
+## 100% Health Insurance
 
 In the USA, your employer is only responsible to cover 50% of an employee's health insurance cost. The remainder of the cost is passed on to the employee, and comes out of their paycheck every month. We don't think this is ethical, so as of September 2018, we're committed to covering at least one (1x) of our four offered health insurance plans in full.
 
@@ -14,12 +25,7 @@ You'll notice in the "Employee Only" column of our Justwork Benefits Overview, t
 
 ![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/M4A/image-shirt-detail-4.jpg)
 
-## Premium Fridays
-
-
-
-
-## A Damn Good Vacation Policy
+## (Roughly) 35 days PTO
 
 ### 15 Days PTO
 
@@ -41,17 +47,17 @@ In addition to our 15 days PTO, and 12 extra long weekends, we also close the of
 
 All in, Sanctuary gives around ~35 paid days off a year.
 
-## Optional 401k
-
-Sanctuary offers an optional 401k for anyone who'd like to save for their future.
-
-Please note - Sanctuary **does not** match employee contributions, as we'd prefer to give people the option to not use it (immigrants don't see much value in 401k if they plan to move home one day). Sanctuary does however cover all of the administrative fees for the account.
-
 ## Profit Sharing
 
 We share profit in a generous and egalitarian way.
 
 [Read more in our Getting Paid section!](/docs/master/money)
+
+## Optional 401k
+
+Sanctuary offers an optional 401k for anyone who'd like to save for their future.
+
+Please note - Sanctuary **does not** match employee contributions, as we'd prefer to give people the option to not use it (immigrants don't see much value in 401k if they plan to move home one day). Sanctuary does however cover all of the administrative fees for the account.
 
 ## Miscellaneous Benefits
 
