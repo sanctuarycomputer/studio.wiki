@@ -48,9 +48,9 @@ At Sanctuary we take the last Friday of every month off. We find that rested, re
 
 We like to say it's an extra 12 long weekends every year.
 
-[You can read a bit more about Premium Friday here.](https://medium.com/sanctuary-computer-inc/12-extra-long-weekends-for-sanctuary-de46ed4c3f85)
+- [Read more here](https://medium.com/sanctuary-computer-inc/12-extra-long-weekends-for-sanctuary-de46ed4c3f85)
 
-### We're closed between Christmas & New Years
+### Office Closed EOY
 
 In addition to our 15 days PTO, and 12 extra long weekends, we also close the office during the week of Christmas, until the week following New Years. Depending on the calendar, this is up to 10 extra paid days off.
 
@@ -60,7 +60,7 @@ For every three years you've been at the company, you're eligible for the Sanctu
 - 6 weeks paid time off
 - 12 weeks working 20hrs a week (remote)
 
-### Notes:
+#### Notes:
 - Sabbaticals do not count toward your PTO balance
 - You need to give 3 full months notice
 - You can not go on sabbatical during another team members sabbatical
