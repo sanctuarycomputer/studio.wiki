@@ -1,3 +1,8 @@
+- [Tools](https://github.com/sanctuarycomputer/studio/wiki/Getting-Onboard#tools)
+- [Dev Tools](https://github.com/sanctuarycomputer/studio/wiki/Getting-Onboard#dev-tools)
+- [Systems](https://github.com/sanctuarycomputer/studio/wiki/Getting-Onboard#systems)
+- [Your First PR](https://github.com/sanctuarycomputer/studio/wiki/Getting-Onboard#your-first-pr)
+
 ![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/83590025.JPG)
 
 ## Tools
@@ -17,6 +22,7 @@ For the devs, here's a few extras:
 - A Ruby version manager ([asdf](https://github.com/asdf-vm/asdf) or [RVM](https://rvm.io/))
 - A Node version manager ([asdf](https://github.com/asdf-vm/asdf) or [n](https://github.com/tj/n))
 - [Homebrew](https://brew.sh/)
+- [ZShell](https://ohmyz.sh/)
 
 While you're at it, you'll want to install the following packages via Homebrew:
 
