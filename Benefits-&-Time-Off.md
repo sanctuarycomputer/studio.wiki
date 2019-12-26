@@ -2,7 +2,7 @@
 
 ## Benefits Overview
 
-Our company runs on Justworks, you you can see an overview of our benefits [here](https://secure.justworks.com/benefits/company_benefits_overviews/f5c116e6-6b3c-4cad-b9e0-d211f70835ae/show).
+Our company runs on Justworks, you you can see an overview of our benefits [here](https://secure.justworks.com/benefits/company_benefits_overviews/23d5c360-dcdd-46ef-9219-b7eb9b4c4034/show).
 
 ## 100% Health Insurance Coverage
 
