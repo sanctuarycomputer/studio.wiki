@@ -1,5 +1,8 @@
 The [dogma](https://en.wikipedia.org/wiki/Dogma_(film)) of sanctucompu
 
+- [High Level](https://github.com/sanctuarycomputer/studio/wiki/Dogma#high-level)
+- [Inspirations & Reactions]
+
 ![dogma](http://i.giphy.com/hyjJ2rylpztrG.gif)
 
 ## High Level
@@ -8,7 +11,7 @@ Often studios like ours begin life with the best of intentions, but as time goes
 
 This document serves to reinforce these values, and give our community a sense of how our culture works.
 
-## Inspirations and Reactions
+## Inspirations & Reactions
 
 First and foremost, Sanctuary Computer offers technical work to commercial clients (Brands, Startups and City Entities).
 
@@ -38,7 +41,7 @@ At the time of writing, Sanctuary's longer term goals are as follows (and not li
 - Start experimenting in non-software engineering industries, such as affordable housing and green technology.
 - Give back to our community through charity and in-kind involvement.
 
-## Candor and Diversity of Ideas
+## Candor & Diversity of Ideas
 
 ![dogma](http://i.giphy.com/XUwa7I4j1YXy8.gif)
 
@@ -54,7 +57,7 @@ We need disagreement. We need dialects. We need diversity of thought and people.
 
 We are proud of sharing ideas and suggestions openly, particularly when they are uncomfortable, and when hearing new suggestions from others, *choose to receive the idea with an open mind everytime*. Diversity of ideas, thoughts and people is a sign of a healthy studio, and any behavior that discourages the like **will not be tolerated**.
 
-## Transparency and Generosity
+## Transparency & Generosity
 
 **Transparency and outward generosity comes back 10X.**
 
@@ -66,7 +69,7 @@ Team members and collaborators are treated generously, as that care most often r
 
 Clients see detailed breakdowns of every cost associated with their pricing, and quotations are considered collaborative.
 
-## Work Life Balance and Mental Clarity
+## Work Life Balance & Mental Clarity
 
 **Sanctuary Computer does not glorify working long hours.**
 
@@ -96,15 +99,15 @@ For this reason, all code is reviewed and agreed upon by all other coders on the
 
 **Pair programming and whiteboarding is highly encouraged.**
 
-### Efficiency and Shiny New Tech
+### Efficiency & Shiny New Tech
 
 For Sanctuary to grow in both innovation and competition, we strive to achieve a balance between the efficiency of "using tools we know well" and "not falling behind the cutting edge".
 
 For this reason, we have a ~15% new-tech budget per project. Should we introduce a new framework, language or infrastructure to the stack, it must have a valid use case (eg: real-time, decentralized) and/or be a meditated direction for the shop's capabilities (eg: virtual reality, blockchain).
 
-When proposed, a 14% new tech solution is favoured over a 16%.
+When proposed, a 14% new tech solution is favored over a 16%.
 
-### Carpenters and Scholars
+### Carpenters & Scholars
 
  In the tech world, it's possible to achieve similar results with vastly different tools and methodologies. For this reason, technologists at Sanctuary Computer value the "consumer-perceived quality" of the resultant work product above all qualitative metrics.
 
