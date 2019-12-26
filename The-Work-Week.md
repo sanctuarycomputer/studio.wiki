@@ -41,3 +41,5 @@ Our cleaner comes every couple of weeks, so in order to keep the workplace nice 
 - Please be diligent about recycling - cans, plastic or glass go in the right side of the bin
 - If the dishwasher is cracked open, it's dirty, so use it! If it's closed shut, it's just finished cleaning, so please empty it.
 - If you use the last paper towel or toilet tissue, please replace the roll!
+
+![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/IMG_0908.JPG)
