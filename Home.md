@@ -38,6 +38,9 @@ This is a Sanctuary for creative people, and for that reason we provide a work e
 
 We welcome anyone who's willing to do their part in making everyone feel safe, and building an open, welcoming and caring place of work.
 
+
+![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/PRAGUE/000244710026.jpg)
+
 ## Where we're going
 
 As a team, we're committed to constantly changing, growing and evolving. We are allergic to "frog boiling", and welcome new ideas with energy and excitement. We plan to always keep the team small and nimble, focusing on ever-increasing our capacity and ability to produce world-class technology experiences.
