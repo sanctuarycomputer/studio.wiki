@@ -1,5 +1,3 @@
-This company is designed interlock nicely with your life.
-
 ![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/sohee_fishing.jpg)
 
 ## Benefits Overview
