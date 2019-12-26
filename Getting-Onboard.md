@@ -46,3 +46,5 @@ To get up and running on the admin side, you'll need the following:
 ## Your first PR
 
 We strive to help onboard new developers so quickly that they put up their first PR on their first day. If you pull that off, nice! If you don't - let us know what we can be doing better.
+
+![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/NEW_MEXICO/IMG_2326.JPG)
