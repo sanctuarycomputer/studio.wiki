@@ -1,3 +1,7 @@
+- [How we started](https://github.com/sanctuarycomputer/studio/wiki#how-we-started)
+- [How we're different](https://github.com/sanctuarycomputer/studio/wiki#how-we-started)
+- [Where we're going](https://github.com/sanctuarycomputer/studio/wiki#where-were-going)
+
 ![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/Neon_Wide_2.jpg)
 
 We're a different type of technology shop, and this is why.
@@ -26,7 +30,7 @@ We go to great lengths to show our clients that we really, really care about the
 Put simply, we care about, and optimize for the client's experience in working with us, much like we'd optimize the UX of an app or website. It's different every time, and needs special attention. In a world where agencies treat clients as "other", it's a powerful point of difference.
 [/note]
 
-### Creatives deserve Sanctuary
+### Makers deserve Sanctuary
 
 At Sanctuary Computer, we work together to be better than the sum of our parts. Be it that we take time to pair program and work through hard problems together, or take extra care to format friendly PR reviews.
 
@@ -37,7 +41,6 @@ This is a Sanctuary for creative people, and for that reason we provide a work e
 **We accept all genders, races, religions, ages, sexualities and backgrounds, and have a zero tolerance poicy for any conflicting behavior.**
 
 We welcome anyone who's willing to do their part in making everyone feel safe, and building an open, welcoming and caring place of work.
-
 
 ![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/PRAGUE/000244710026.jpg)
 
