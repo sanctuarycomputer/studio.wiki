@@ -5,5 +5,5 @@
 - Shipping Code
 - [Benefits & Time Off](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off)
 - [Getting Paid](https://github.com/sanctuarycomputer/studio/wiki/Getting-Paid)
-- Quality & Hospitality
+- [Quality & Hospitality](https://github.com/sanctuarycomputer/studio/wiki/Quality-&-Hospitality)
 - [Recommended Reading](https://github.com/sanctuarycomputer/studio/wiki/Recommended-Reading)
