@@ -70,7 +70,8 @@ For every three years you've been at the company, you're eligible for the Sanctu
 
 We share profit in a generous and egalitarian way.
 
-[Read more in our Getting Paid section!](/docs/master/money)
+- [Profit Share Calculator](http://profit.sanctuary.computer/)
+- [Read more here](https://github.com/sanctuarycomputer/studio/wiki/Getting-Paid#sharing-profit)
 
 ## Optional 401k
 
