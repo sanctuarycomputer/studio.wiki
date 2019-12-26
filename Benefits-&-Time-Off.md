@@ -22,6 +22,8 @@ As of September 2018, the Healthcare plans we offer are:
 We believe Health Care is a human right, so at Sanctuary, we will always offer at least one tier of health insurance covered entirely by the company.
 [/note]
 
+![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/M4A/image-shirt-detail-4.jpg)
+
 ## Premium Fridays
 
 At Sanctuary we take the last Friday of every month off. We find that reseted, and refreshed developers create better products. Plus, it gives you a chance to camp or hike, and get out of this city, or even work on side projects or freelance in a calm, easy way!
