@@ -3,7 +3,7 @@
 - [Dogma](https://github.com/sanctuarycomputer/studio/wiki/Dogma)
 - [Getting Onboard](https://github.com/sanctuarycomputer/studio/wiki/Getting-Onboard)
 - [The Work Week](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week)
-- Shipping Code
+- [Shipping Code](https://github.com/sanctuarycomputer/studio/wiki/Shipping-Code)
 - [Benefits & Time Off](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off)
 - [Getting Paid](https://github.com/sanctuarycomputer/studio/wiki/Getting-Paid)
 - [Quality & Hospitality](https://github.com/sanctuarycomputer/studio/wiki/Quality-&-Hospitality)
