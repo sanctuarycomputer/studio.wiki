@@ -40,6 +40,8 @@ On Mondays, we'll plan our sprint for the week, and update our clients of our pr
 
 Every day sans monday, we'll do Standup at 11:00am. We'll go clockwise around the circle and talk about what we did yesterday, and what we're planning to do today. It's a chance to ask for updates on any blockers, and lets everyone know what's being worked on!
 
+![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/PRAGUE/000244710011.jpg)
+
 ## Friday Retrospective at 3pm
 
 Around 3pm on Friday we'll do a retrospective. That's when we discuss our projects from a high level, and identify concerns that we need to solve for in the coming week. It's a chance to rest and reflect so we can go into the weekend relaxed.
