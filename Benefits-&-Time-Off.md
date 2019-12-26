@@ -19,7 +19,7 @@ Our company runs on Justworks, you you can see an overview of our benefits [here
 
 In the USA, your employer is only responsible to cover 50% of an employee's health insurance cost. The remainder of the cost is passed on to the employee, and comes out of their paycheck every month. We don't think this is ethical, so as of September 2018, we're committed to covering at least one (1x) of our four offered health insurance plans in full.
 
-You'll notice in the "Employee Only" column of our Justwork Benefits Overview, there are 3 plans offered at $0.00 employee contribution 😃
+You'll notice in the "Employee Only" column of our Justwork Benefits Overview, there will be at least 1x plan offered at $0.00 employee contribution 😃
 
 - [Buy our sweater](https://m4a.sanctuary.computer/)
 - [Read more here](https://medium.com/sanctuary-computer-inc/we-provide-100-healthcare-coverage-391f3a121164)
