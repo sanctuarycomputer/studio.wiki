@@ -1,3 +1,8 @@
+- Profit Share
+- How We Set Salaries
+  - Skills Matrix
+  - Salary Cap
+
 ![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/sohee_fishing.jpg)
 
 ## Sharing Profit
