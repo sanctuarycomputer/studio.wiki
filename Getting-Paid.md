@@ -16,13 +16,13 @@ In our endeavor to create an egalitarian workplace, we have a few rules around h
 
 ### Salary Bands
 
-| Level                 | Salary Band      | Cool  |
-|-----------------------|------------------|-------|
-| Junior                | $60k - 70k USD   | $1600 |
-| Mid Level             | $70k - 80k USD   |   $12 |
-| Experienced Mid Level | $80k - 90k USD   |    $1 |
-| Senior                | $90k - 100k USD  |    $1 |
-| Lead                  | $100k - 110k USD |    $1 |
+| Level                 | Salary Band      |
+|-----------------------|------------------|
+| Junior                | $60k - 70k USD   |
+| Mid Level             | $70k - 80k USD   |
+| Experienced Mid Level | $80k - 90k USD   |
+| Senior                | $90k - 100k USD  |
+| Lead                  | $100k - 110k USD |
 
 ## Sharing Profit
 
