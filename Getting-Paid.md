@@ -10,14 +10,12 @@
 ## How We Set Salaries
 
 In our endeavor to create an egalitarian workplace, we have a few rules around how salaries are set:
-- We offer a generous and egalitarian profit share to all members
-- We have a Salary Cap of $110,000 USD
+- We offer a generous and egalitarian [profit share](https://github.com/sanctuarycomputer/studio/wiki/Getting-Paid#profit-share) to all members
+- We have a salary cap of $110,000 USD
 - We do not differentiate between roles (ie, Designers, Developers, Strategists, Managers are all paid on the same pay scale)
 - We use a Skills Matrix to deterministically set an individual's salary, and provide a trailmap for those who want to level up faster
-- We assess this once a year
 
 ### Salary Bands
-*Please note: In the possible future case that someone is employed outside of NYC, their Salary will be adjusted to correspond to the cost of living in their area.*
 
 | Level                 | Salary Band      |
 |-----------------------|------------------|
@@ -26,6 +24,8 @@ In our endeavor to create an egalitarian workplace, we have a few rules around h
 | Experienced Mid Level | $80k - 90k USD   |
 | Senior                | $90k - 100k USD  |
 | Lead                  | $100k - 110k USD |
+
+*Please note: In the possible future case that someone is employed outside of NYC, their Salary will be adjusted to correspond to the cost of living in their area.*
 
 ### Skills Matrix
 
@@ -39,20 +39,20 @@ While this sounds a bit corporate, it actually comes from a place of egalitarian
 
 We all share in the company's profit, in a egalitarian and generous way.
 
-Our profit share calculator is [here](http://profit.sanctuary.computer/), and the math is open source [here](https://github.com/sanctuarycomputer/studio/tree/master/PROFIT_SHARE_CALCULATOR). It's not a measily bonus given at the end of the year, but instead it's vesting share of our generous profit pool that we distribute right before the end of the financial year (for tax purposes).
+Our profit share calculator is [here](http://profit.sanctuary.computer/), and the math is open source [here](https://github.com/sanctuarycomputer/studio/tree/master/PROFIT_SHARE_CALCULATOR). It's not a trivial bonus given at the end of the year, but instead it's vesting share of our generous profit pool that we distribute right before the end of the financial year (for tax purposes).
 
 > An employee who's been at Sanctuary Computer for 3 - 4 years might make between $24,000 to $48,000 USD in profit share after a successful year.
 
 The longer you've been at Sanctuary, the deeper the grooves of your effect on our group dynamic and mindshare. Everyone at Sanctuary earns one (1x) profit share unit per month, capped at four years worth (or 48).
 
-We believe this is far more valuable than equity - Sanctuary Computer is just a bunch of desks and monitors in a room. What's really valuable is our ability to generate profit year over year, so that's what we distribute to our team.
+We believe this is more valuable than equity - Sanctuary Computer is just a bunch of desks and monitors in a room. What's really valuable is our ability to generate profit year over year, so that's what we distribute to our team.
 
 - Read more about our profit share [here](https://medium.com/sanctuary-computer-inc/why-and-how-we-share-profit-fba9643d5623)
 - Test it out in our [interactive profit calculator](http://profit.sanctuary.computer/)!
 
 ## Some Tips
 
-Growing your salary is simple: it's measured by value, and is totally up to you. Outside of "just doing your job", the following traits make you more valuable to the company:
+Take a look at the skills matrix, and you'll quickly see that growing your salary is simple: it's measured by value, and is totally up to you. Outside of "just doing your work", the following traits make you more valuable to the company:
 
 ### Being Valuable
 From a high level - we're able to justify paying an individual more money if they are growing more valuable to the company. As a creative person, you become more valuable as your depth and bredth of experience grows, not because you're smarter, but because you're able to achieve more with less help, and thus we need less people to achieve bigger things.
