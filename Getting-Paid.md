@@ -1,4 +1,4 @@
-- How We Set Salaries
+- [How We Set Salaries](https://github.com/sanctuarycomputer/studio/wiki/Getting-Paid#how-we-set-salaries)
   - Salary Bands
   - Skills Matrix
   - Salary Cap
@@ -16,6 +16,7 @@ In our endeavor to create an egalitarian workplace, we have a few rules around h
 - We assess this once a year
 
 ### Salary Bands
+*Please note: In the possible future case that someone is employed outside of NYC, their Salary will be adjusted to correspond to the cost of living in their area.*
 
 | Level                 | Salary Band      |
 |-----------------------|------------------|
