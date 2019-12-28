@@ -11,8 +11,9 @@
 In our endeavor to create an egalitarian workplace, we have a few rules around how salaries are set:
 - We offer a generous and egalitarian profit share to all members
 - We have a Salary Cap of $110,000 USD
-- We do not differentiate between roles (ie, Designers, Developers, Managers are all paid on the same pay scale)
+- We do not differentiate between roles (ie, Designers, Developers, Strategists, Managers are all paid on the same pay scale)
 - We use a Skills Matrix to deterministically set an individual's salary, and provide a trailmap for those who want to level up faster
+- We assess this once a year
 
 ### Salary Bands
 
@@ -23,6 +24,16 @@ In our endeavor to create an egalitarian workplace, we have a few rules around h
 | Experienced Mid Level | $80k - 90k USD   |
 | Senior                | $90k - 100k USD  |
 | Lead                  | $100k - 110k USD |
+
+### Skills Matrix
+
+In order to set salary, a lead will build out the team members' skill matrix. This includes "hard skills" (like how well they know `git`) and softer skills, like willingness to coach others, and ability to manage clients. That skill matrix snapshot is used to assess which salary band the individual falls into.
+
+While this sounds a bit corporate, it actually comes from a place of egalitarianism. A lot of companies don't define this type of thing, hoping they can get away with paying individuals as little as possible, for as long as possible. Instead, we free ourselves of bias and manipulation by codifying this process.
+
+- [Our skills matrix is here](https://docs.google.com/spreadsheets/d/1kXiPoqZ7Mi4M3O2LlQOdglI_sCfSnXZopqY798q5PJ0/edit?usp=sharing)
+
+### Why a Salary Cap?
 
 ## Sharing Profit
 
