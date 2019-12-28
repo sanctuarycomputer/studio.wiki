@@ -1,9 +1,28 @@
 - How We Set Salaries
+  - Salary Bands
   - Skills Matrix
   - Salary Cap
 - Profit Share
 
 ![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/sohee_fishing.jpg)
+
+## How We Set Salaries
+
+In our endeavor to create an egalitarian workplace, we have a few rules around how salaries are set:
+- We offer a generous and egalitarian profit share to all members
+- We have a Salary Cap of $110,000 USD
+- We do not differentiate between roles (ie, Designers, Developers, Managers are all paid on the same pay scale)
+- We use a Skills Matrix to deterministically set an individual's salary, and provide a trailmap for those who want to level up faster
+
+### Salary Bands
+
+| Level                 | Salary Band      | Cool  |
+|-----------------------|------------------|-------|
+| Junior                | $60k - 70k USD   | $1600 |
+| Mid Level             | $70k - 80k USD   |   $12 |
+| Experienced Mid Level | $80k - 90k USD   |    $1 |
+| Senior                | $90k - 100k USD  |    $1 |
+| Lead                  | $100k - 110k USD |    $1 |
 
 ## Sharing Profit
 
