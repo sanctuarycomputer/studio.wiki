@@ -56,6 +56,9 @@ some ideas:
 - https://blog.pragmaticengineer.com/scaling-engineering-teams-via-writing-things-down-rfcs/
 
 ## Build a Zenhub Board
+
+TODO
+
 ## Setup Automated Testing & Deployments
 
 #### Assumptions:
@@ -348,4 +351,9 @@ the page ranking?
 project with Google Webmaster Tools? Do you have a crawlable site map?
 
 ## Handoff an Operator Manual
+
+TODO
+
 ## Code Best Practices
+
+TODO
