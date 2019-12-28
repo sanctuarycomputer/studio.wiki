@@ -2,8 +2,8 @@
   - Salary Bands
   - Skills Matrix
   - Salary Cap
-- Profit Share
-- Some Tips
+- [Profit Share](https://github.com/sanctuarycomputer/studio/wiki/Getting-Paid#profit-share)
+- [Some Tips](https://github.com/sanctuarycomputer/studio/wiki/Getting-Paid#some-tips)
 
 ![](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/sohee_fishing.jpg)
 
