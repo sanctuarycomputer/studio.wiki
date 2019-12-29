@@ -59,7 +59,7 @@ In addition to our 15 days PTO, and 12 extra long weekends, we also close the of
 
 ### Sick Days
 
-Sick Days aren't really tracked, but they're expected to be filed on the same day. If you're sick more than a 5 times a year, go use your damn health insurance OK!
+Sick Days aren't really tracked, but they need to be applied for on the same day. If you're sick more than a ~5 times a year, _go use your damn health insurance OK_!
 
 ## The Sanctuary Sabbatical
 
