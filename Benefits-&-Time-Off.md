@@ -4,6 +4,7 @@
   - 15 Days PTO
   - 12 Premium Fridays
   - Office Closed EOY
+  - Sick Days
 - [The Sanctuary Sabbatical](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#the-sanctuary-sabbatical)
 - [Profit Share](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#profit-share)
 - [Optional 401k](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#optional-401k)
@@ -55,6 +56,10 @@ At Sanctuary we take the last Friday of every month off. We find that rested, re
 In addition to our 15 days PTO, and 12 extra long weekends, we also close the office during the week of Christmas, until the week following New Years. 
 
 > Depending on the calendar year, this can be up 10 extra days PTO.
+
+### Sick Days
+
+Sick Days aren't really tracked, but they're expected to be filed on the same day. If you're sick more than a 5 times a year, go use your damn health insurance OK!
 
 ## The Sanctuary Sabbatical
 
