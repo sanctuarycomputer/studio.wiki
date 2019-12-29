@@ -28,7 +28,7 @@ We care deeply about, and optimize for the client's experience in working with u
 
 **In a world where agencies treat clients as "other", it's a powerful point of difference.**
 
-### Makers deserve Sanctuary
+### Workers deserve Sanctuary
 
 At Sanctuary Computer, we work together to be better than the sum of our parts. Be it that we take time to pair program and work through hard problems together, or take extra care to format friendly PR reviews.
 
