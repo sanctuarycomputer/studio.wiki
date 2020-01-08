@@ -27,13 +27,13 @@ In our endeavor to create an egalitarian workplace, we have a few rules around h
 
 *Please note: In the possible future case that someone is employed outside of NYC, their Salary will be adjusted to correspond to the cost of living in their area.*
 
-### Skills Matrix
+### Skill Tree
 
 In order to set salary, a lead will build out the team members' skill matrix. This includes "hard skills" (like how well they know `git`) and softer skills, like willingness to coach others, and ability to manage clients. That skill matrix snapshot is used to assess which salary band the individual falls into.
 
 While this sounds a bit corporate, it actually comes from a place of egalitarianism. A lot of companies don't define this type of thing, hoping they can get away with paying individuals as little as possible, for as long as possible. Instead, we free ourselves of bias and manipulation by codifying this process.
 
-- [Our skills matrix is here](https://docs.google.com/spreadsheets/d/1kXiPoqZ7Mi4M3O2LlQOdglI_sCfSnXZopqY798q5PJ0/edit?usp=sharing) 
+- [Our skill tree is here](https://docs.google.com/spreadsheets/d/1kXiPoqZ7Mi4M3O2LlQOdglI_sCfSnXZopqY798q5PJ0/edit?usp=sharing) 
 
 ![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/83590002.JPG)
 
