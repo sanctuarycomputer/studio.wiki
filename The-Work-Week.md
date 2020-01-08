@@ -56,11 +56,12 @@ In the spirit of [Yvon Chouinard's "Let My People Go Surfing"](https://www.patag
 
 [You can read a bit more about Premium Friday here.](https://medium.com/sanctuary-computer-inc/12-extra-long-weekends-for-sanctuary-de46ed4c3f85)
 
-## Lunch, Doc & Dentist, Jury Duty and other Absences
+## Lunch, Jury Duty and other Absences
 
-We don't monitor any of this stuff, but given we charge our clients time and materials based on an 8 hour day, it's important to define a couple things:
-- Lunch is roughly 30 minutes, give or take. If you want to have the occasional long lunch with a friend or something, that's fine, but do note that you're expected to stay long enough to make up the time.
-- Jury Duty is part of living in these United States, so do it. It's paid, but let us know if it's going to be more than 2 full days. It's usually a lot of waiting around, so please bring your laptop and be available for communication / PR reviews, etc.
+We're not strict on any of this stuff, but given we charge our clients time and materials based on an 8 hour day, it's important to define a couple things:
 
+- Lunch is 30 minutes, give or take. If you want to have the occasional long lunch with an old pal from your highschool lacrosse team or something, that's fine, but note that you're expected to stay long to make up the time in those cases.
+- Jury Duty is part of living in these United States, so do it. It's paid, but let us know if it's going to be more than 2 full days. It usually involves a lot of waiting around, so please bring your laptop and be available for communication / PR reviews, etc.
+- Given our 11am start time and great work/life balance, we prefer that doctor / dentist / other absences are organized before work, when possible. Of course, we get it's hard to do that, so just do your best.
 
 ![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/IMG_0908.JPG)
