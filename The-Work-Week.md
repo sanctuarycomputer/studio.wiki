@@ -8,6 +8,7 @@
 - [80/20 Time after Retrospective](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#8020-time-after-retrospective)
 - [Premium Fridays](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#premium-fridays)
 - [Keeping this place running](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#keeping-this-place-running)
+- [Lunch, Jury Duty and other Absences](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#lunch-jury-duty-and-other-absences)
 
 ![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/sodell3d.png)
 
