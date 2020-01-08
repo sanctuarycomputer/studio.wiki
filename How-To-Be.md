@@ -17,6 +17,8 @@ In addition, if you prefer a specific pronoun, please be upfront and let the tea
 
 Given our profit share, you may assume that we place a major emphasis on efficiency (building things fast means more profit). This is not the case - the quality of our work is the most important metric - as it's our current projects that win us future jobs!
 
+![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MURDER_MYSTERY/000256750019.jpg)
+
 ## How to Treat Clients
 
 Working with Sanctuary Computer should be an effortless and welcoming experience.
@@ -36,3 +38,6 @@ We like to say that when a client first sees their website, it should be like a 
 Making that happen is not in fact magic: it's hard work. To pull this off, we must check our work at every breakpoint before pushing it up, critique every Pull Request for visual changes and CSS tweaks, and be diligent about creating a backlog of `TODO` list items to address before the client sees the site.
 
 **Note:** A client may first open their website on their phone, so it's important that our Mobile version has the same level of polish as desktop!
+
+![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MURDER_MYSTERY/000256750008.jpg)
+
