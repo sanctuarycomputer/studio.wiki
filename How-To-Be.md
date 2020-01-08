@@ -1,16 +1,29 @@
+- [Gendered Language & Pronouns](https://github.com/sanctuarycomputer/studio/wiki#how-we-started)
+- [Prioritize Quality, then Efficiency](https://github.com/sanctuarycomputer/studio/wiki#how-we-started)
+- [How to Treat Clients](https://github.com/sanctuarycomputer/studio/wiki#where-were-going)
 
+## Gendered Language & Pronouns
 
-## Gendered Language
+In our mission to be the most welcoming, and least alienating workplace possible, we endeavor to remove all gendered language from our vocabulary. We're kinda grandfathered into an old lexicon, and old habit die hard, so we understand it's easy to slip up.
+
+This means trying your earnest best to:
+- Avoid gendered grouping words like "hey guys" when referring to a group of people who may identify as men
+- Avoid tech / business sayings like "manpower", "mythical man month", "drama queen", etc
+- Avoid mentioning someone's gender when it's not necessary to do so (it can be alienating to an individual if you incorrectly assume)
+
+In addition, if you prefer a specific pronoun, please be upfront and let the team know however you're most comfortable (in person, or via email / slack is fine).
 
 ## Prioritize Quality, then Efficiency
 
-## Technical Hospitality
+Given our profit share, you may assume that we place a major emphasis on efficiency (building things fast means more profit). This is not the case - the quality of our work is the most important metric - as it's our current projects that win us future jobs!
+
+## How to Treat Clients
 
 Working with Sanctuary Computer should be an effortless and welcoming experience.
 
 For that reason, we stand by the following points:
 - Our clients feel like we can solve their problems with simplicity, rather than complexity (even if there's hard problems under the hood).
-- We ensure that our technical language is accessible, digestable, and easy to understand.
+- We ensure that our technical language is accessible, digestible, and easy to understand.
 - We work to lower the amount of organizational work our client needs to do on their end.
 - When our client is talking, we listen, and listen hard. Our job is to read their mind, not steer the conversation.
 
