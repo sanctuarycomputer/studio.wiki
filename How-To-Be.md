@@ -1,6 +1,6 @@
-- [Gendered Language & Pronouns](https://github.com/sanctuarycomputer/studio/wiki#how-we-started)
-- [Prioritize Quality, then Efficiency](https://github.com/sanctuarycomputer/studio/wiki#how-we-started)
-- [How to Treat Clients](https://github.com/sanctuarycomputer/studio/wiki#where-were-going)
+- [Gendered Language & Pronouns](https://github.com/sanctuarycomputer/studio/wiki/How-To-Be#gendered-language--pronouns)
+- [Prioritize Quality, then Efficiency](https://github.com/sanctuarycomputer/studio/wiki/How-To-Be#prioritize-quality-then-efficiency)
+- [How to Treat Clients](https://github.com/sanctuarycomputer/studio/wiki/How-To-Be#how-to-treat-clients)
 
 ## Gendered Language & Pronouns
 
@@ -28,6 +28,8 @@ For that reason, we stand by the following points:
 - When our client is talking, we listen, and listen hard. Our job is to read their mind, not steer the conversation.
 
 The way we describe our approach to client relationships is best described as Technical Hospitality, and [you can read more about it here](https://medium.com/sanctuary-computer-inc/technical-hospitality-pt-1-introduction-5313e940ae3).
+
+### Mic Drops
 
 We like to say that when a client first sees their website, it should be like a **mic drop**. They should be gob-smacked by how beautiful and perfect it is when they first open it. It's that magic that has them raving about how easy we were to work with.
 
