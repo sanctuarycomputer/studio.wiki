@@ -35,6 +35,8 @@ While this sounds a bit corporate, it actually comes from a place of egalitarian
 
 - [Our skills matrix is here](https://docs.google.com/spreadsheets/d/1kXiPoqZ7Mi4M3O2LlQOdglI_sCfSnXZopqY798q5PJ0/edit?usp=sharing) 
 
+![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/83590002.JPG)
+
 ## Profit Share
 
 We all share in the company's profit, in a egalitarian and generous way.
