@@ -1,6 +1,6 @@
 - [How We Set Salaries](https://github.com/sanctuarycomputer/studio/wiki/Getting-Paid#how-we-set-salaries)
   - Salary Bands
-  - Skills Matrix
+  - Skill Tree
   - Salary Cap
 - [Profit Share](https://github.com/sanctuarycomputer/studio/wiki/Getting-Paid#profit-share)
 - [Some Tips](https://github.com/sanctuarycomputer/studio/wiki/Getting-Paid#some-tips)
@@ -102,3 +102,5 @@ And sure, you can do that here too.
 However, because this is not a normal company with a normal management structure, the best way to take on more responsibility is to identify somewhere we can improve as a team, and make it your job to fix it. If you think that someone is spending far too long doing things that aren't valuable for their time spent, tell them you can help! If you think one of our technology stack or code styleguide can use some tweaking, do the work to bring it up to speed.
 
 The best way to take on responsibility is to create positive change. New ideas are **always** welcomed, and are incredibly valuable.
+
+![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MURDER_MYSTERY/000256740007.jpg)
