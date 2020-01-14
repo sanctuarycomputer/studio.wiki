@@ -35,6 +35,10 @@ Why design systems are important, how to create and maintain them, and how to ac
 
 ### [The Rails Doctrine](https://rubyonrails.org/doctrine/)
 
+### [Apprenticeship Patterns: Guidance For the Aspiring Software Craftsman](https://www.goodreads.com/en/book/show/5608045-apprenticeship-patterns)
+
+An awesome guide on how to grow as a software engineer. Written for software engineers, but its lessons apply across any role. PDF can be found [here](http://www.simecr.it/new/wp-content/uploads/2014/04/Apprenticeship-Patterns-Guidance-for-the-Aspiring-Software-Craftsman.pdf).
+
 ## Ways of Working
 
 ### [Making Work Visible](https://www.goodreads.com/book/show/36458712)
