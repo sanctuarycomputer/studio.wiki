@@ -29,14 +29,15 @@ In our endeavor to create an egalitarian workplace, we have a few rules around h
 
 According to [Numbeo](https://www.numbeo.com/cost-of-living/compare_cities.jsp?country1=Germany&city1=Berlin&country2=United+States&city2=New+York%2C+NY), the cost of living in Berlin is 49.35% of NYC. As such, our Berlin salary bands are:
 
-| Level                 | Salary Band (USD)    |
-|-----------------------|----------------------|
-| Junior                | $29.61k - 34.55k USD |
-| Mid Level             | $34.55k - 39.48k USD |
-| Experienced Mid Level | $39.48k - 44.42k USD |
-| Senior                | $44.42k - 49.35k USD |
-| Lead                  | $49.35k - 54.29k USD |
+| Level                 | Salary Band (USD)    | Salary Band (EUR)  |
+|-----------------------|----------------------|--------------------|
+| Junior                | $29.61k - 34.55k USD | €26.54 - 30.96 EUR |
+| Mid Level             | $34.55k - 39.48k USD | €30.96 - 35.38 EUR |
+| Experienced Mid Level | $39.48k - 44.42k USD | €35.38 - 39.81 EUR |
+| Senior                | $44.42k - 49.35k USD | €39.81 - 44.23 EUR |
+| Lead                  | $49.35k - 54.29k USD | €44.23 - 48.65 EUR |
 
+Berliners are paid in euro, so that their payment amount is consistent. This conversion was done at January 15th, 2020, and will be assessed yearly.
 
 ### Skill Tree
 
