@@ -15,7 +15,7 @@ In our endeavor to create an egalitarian workplace, we have a few rules around h
 - We do not differentiate between roles (ie, Designers, Developers, Strategists, Managers are all paid on the same pay scale)
 - We use a Skills Matrix to deterministically set an individual's salary, and provide a trailmap for those who want to level up faster
 
-### Salary Bands
+### Salary Bands (NYC)
 
 | Level                 | Salary Band      |
 |-----------------------|------------------|
@@ -25,7 +25,18 @@ In our endeavor to create an egalitarian workplace, we have a few rules around h
 | Senior                | $90k - 100k USD  |
 | Lead                  | $100k - 110k USD |
 
-*Please note: In the possible future case that someone is employed outside of NYC, their Salary will be adjusted to correspond to the cost of living in their area.*
+### Salary Bands (Berlin)
+
+According to [Numbeo](https://www.numbeo.com/cost-of-living/compare_cities.jsp?country1=Germany&city1=Berlin&country2=United+States&city2=New+York%2C+NY), the cost of living in Berlin is 49.35% of NYC. As such, our Berlin salary bands are:
+
+| Level                 | Salary Band (USD)    |
+|-----------------------|----------------------|
+| Junior                | $29.61k - 34.55k USD |
+| Mid Level             | $34.55k - 39.48k USD |
+| Experienced Mid Level | $39.48k - 44.42k USD |
+| Senior                | $44.42k - 49.35k USD |
+| Lead                  | $49.35k - 54.29k USD |
+
 
 ### Skill Tree
 
