@@ -5,7 +5,7 @@
   - 12 Premium Fridays
   - Office Closed EOY
   - Sick Days
-- [Beta: Work from Home Allowance]()
+- [Beta: Work from Home Allowance](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#beta-work-from-home-allowance)
 - [The Sanctuary Sabbatical](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#the-sanctuary-sabbatical)
 - [Profit Share](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#profit-share)
 - [Optional 401k](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#optional-401k)
