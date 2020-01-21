@@ -5,6 +5,7 @@
   - 12 Premium Fridays
   - Office Closed EOY
   - Sick Days
+- [Beta: Work from Home Allowance]()
 - [The Sanctuary Sabbatical](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#the-sanctuary-sabbatical)
 - [Profit Share](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#profit-share)
 - [Optional 401k](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#optional-401k)
@@ -60,6 +61,23 @@ In addition to our 15 days PTO, and 12 extra long weekends, we also close the of
 ### Sick Days
 
 Sick Days aren't really tracked, but they need to be applied for on the same day. If you're sick more than a ~5 times a year, _go use your damn health insurance OK_!
+
+## Beta: Work from Home Allowance
+
+Sanctuary is not a remote company. We value spontaneous conversations, we solve problems but crowding around whiteboards, and we produce better work faster with a stronger mindshare.
+
+However - there are the occasional days when working from home is just better. Maybe you have a sore belly. Maybe you're waiting for someone to repair you fridge. Maybe you just need to focus. This is not remote work for digital nomads, it's for those times that making it into the office is just too hard.
+
+So, we're launching a `beta` with **5 days allowance**. If it goes well, and everyone is cool about it, we'll keep it. It's an experiment.
+
+When working from home:
+- You need to book it through your Justworks account
+- You must be on the same timezone as the Sanctuary
+- Before booking, make sure you don't have any in-person meetings already booked for that day
+- Ensure you have constant, reliable internet, fast enough for video calls and screen sharing
+- Ask someone in the studio to dial you in for standup, it's on you to organize this
+- Put in a normal, full 8 hour work day from the time you start
+- You're expected to be on Slack and people may call you
 
 ## The Sanctuary Sabbatical
 
