@@ -64,7 +64,7 @@ Sick Days aren't really tracked, but they need to be applied for on the same day
 
 ## Beta: Work from Home Allowance
 
-Sanctuary is not a remote company. We value spontaneous conversations, we solve problems but crowding around whiteboards, and we produce better work faster with a stronger mindshare.
+Sanctuary is not a remote company. We value spontaneous conversations, we solve problems by crowding around whiteboards, and we produce better work faster with a stronger mindshare.
 
 However - there are the occasional days when working from home is just better. Maybe you have a sore belly. Maybe you're waiting for someone to repair you fridge. Maybe you just need to focus. This is not remote work for digital nomads, it's for those times that making it into the office is just too hard.
 
