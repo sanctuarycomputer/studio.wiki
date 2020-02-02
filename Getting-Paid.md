@@ -47,8 +47,6 @@ While this sounds a bit corporate, it actually comes from a place of egalitarian
 
 - [Our skill tree is here](https://docs.google.com/spreadsheets/d/1kXiPoqZ7Mi4M3O2LlQOdglI_sCfSnXZopqY798q5PJ0/edit?usp=sharing) 
 
-**Note:** If you'd like to look back on these, you can find a link to your own document in Justworks, under "Notes".
-
 ![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/83590002.JPG)
 
 ## Profit Share
