@@ -57,6 +57,21 @@ In the spirit of [Yvon Chouinard's "Let My People Go Surfing"](https://www.patag
 
 [You can read a bit more about Premium Friday here.](https://medium.com/sanctuary-computer-inc/12-extra-long-weekends-for-sanctuary-de46ed4c3f85)
 
+## Keeping this place running
+
+- Boxes must be broken down and left next fridge
+- Separate your trash for recycling
+- Never leave anything in the sink EVER
+- If the dishwasher is clean, you HAVE to empty it
+- If there's trash by the door, take it out
+- If there's packaging on the table, take it out
+- If you finish the snacks, refill them
+- Keep the fridge clean
+- If you eat lunch anywhere wipe it down
+- If you're in a meeting, you're responsible for cleaning up after it
+- Change the toilet paper roll
+- Change the trash if necessary
+
 ## Lunch, Jury Duty and other Absences
 
 We're not strict on any of this stuff, but given we charge our clients time and materials based on an 8 hour day, it's important to define a couple things:
