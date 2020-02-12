@@ -5,7 +5,7 @@
   - Post Sprint Planning
 - [Daily Standup at 11am](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#daily-standup-at-11am)
 - [Friday Retrospective at 11am](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#friday-retrospective-at-11am)
-- [Internal Time](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#internal-time)
+- [Growth Time](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#internal-time)
 - [Premium Fridays](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#premium-fridays)
 - [Keeping this place running](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#keeping-this-place-running)
 - [Lunch, Jury Duty and other Absences](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#lunch-jury-duty-and-other-absences)
@@ -47,7 +47,7 @@ Every day sans monday, we'll do Standup at 11:00am. We'll go clockwise around th
 
 Around 11am on Friday we'll do a retrospective, in the place of standup. That's when we discuss our projects from a high level, and identify concerns that we need to solve for in the coming week. It's a chance to rest and reflect so we can go into the weekend relaxed.
 
-## Internal Time
+## Growth Time
 
 If you'd like to spend some time learning a thing or two that's not directly required for the project you're on, thats fine! It's something we expect and have built in to our business model - so provided you're still hitting deadlines and being generally responsible, go for it!
 
