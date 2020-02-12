@@ -5,7 +5,7 @@
   - Post Sprint Planning
 - [Daily Standup at 11am](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#daily-standup-at-11am)
 - [Friday Retrospective at 3pm](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#friday-retrospective-at-3pm)
-- [80/20 Time after Retrospective](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#8020-time-after-retrospective)
+- [Internal Time](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#internal-time)
 - [Premium Fridays](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#premium-fridays)
 - [Keeping this place running](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#keeping-this-place-running)
 - [Lunch, Jury Duty and other Absences](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#lunch-jury-duty-and-other-absences)
