@@ -4,7 +4,7 @@
   - During the Planning Session
   - Post Sprint Planning
 - [Daily Standup at 11am](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#daily-standup-at-11am)
-- [Friday Retrospective at 3pm](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#friday-retrospective-at-3pm)
+- [Friday Retrospective at 11am](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#friday-retrospective-at-11am)
 - [Internal Time](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#internal-time)
 - [Premium Fridays](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#premium-fridays)
 - [Keeping this place running](https://github.com/sanctuarycomputer/studio/wiki/The-Work-Week#keeping-this-place-running)
@@ -43,9 +43,9 @@ Every day sans monday, we'll do Standup at 11:00am. We'll go clockwise around th
 
 ![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/PRAGUE/000244710011.jpg)
 
-## Friday Retrospective at 3pm
+## Friday Retrospective at 11am
 
-Around 3pm on Friday we'll do a retrospective. That's when we discuss our projects from a high level, and identify concerns that we need to solve for in the coming week. It's a chance to rest and reflect so we can go into the weekend relaxed.
+Around 11am on Friday we'll do a retrospective, in the place of standup. That's when we discuss our projects from a high level, and identify concerns that we need to solve for in the coming week. It's a chance to rest and reflect so we can go into the weekend relaxed.
 
 ## Internal Time
 
