@@ -49,7 +49,7 @@ Around 3pm on Friday we'll do a retrospective. That's when we discuss our projec
 
 ## Internal Time
 
-If you'd like to spend some time learning a thing or two that's not directly required for the project you're on, thats fine! that's something we expect and build in to our business model - so provided you're still hitting deadlines and being generally responsible, just go for it!
+If you'd like to spend some time learning a thing or two that's not directly required for the project you're on, thats fine! It's something we expect and have built in to our business model - so provided you're still hitting deadlines and being generally responsible, go for it!
 
 ### Some rules of thumb:
 - If you'd like to learn something completely unrelated to your project (say designing some album covers or learning a new programming technique), anything under ~4 hours of time per week doesn't need approval.
