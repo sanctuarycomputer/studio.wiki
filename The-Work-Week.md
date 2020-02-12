@@ -47,9 +47,14 @@ Every day sans monday, we'll do Standup at 11:00am. We'll go clockwise around th
 
 Around 3pm on Friday we'll do a retrospective. That's when we discuss our projects from a high level, and identify concerns that we need to solve for in the coming week. It's a chance to rest and reflect so we can go into the weekend relaxed.
 
-## 80/20 Time after Retrospective
+## Internal Time
 
-After Retrospective, we like to work on some learning or side project hacking work. It's a chance to fit a bit of that passion project into the work week, and generally progress as a creative outside of the project you're on.
+If you'd like to spend some time learning a thing or two that's not directly required for the project you're on, thats fine! that's something we expect and build in to our business model - so provided you're still hitting deadlines and being generally responsible, just go for it!
+
+### Some rules of thumb:
+- If you'd like to learn something completely unrelated to your project (say designing some album covers or learning a new programming technique), anything under ~4 hours of time per week doesn't need approval.
+- If you'd like to learn or build something that will make your project more successful, like writing about open sourcing some part of your work on Sanctuary channels, that's fine too! Even if it's more than 4 hours a week, given it's intertwined with the success of your project, it's acceptable. Please run it by a couple people to gut check the idea, and be responsible about shipping client work in time and on budget regardless.
+- Starting side businesses or working freelance is strictly a no-go. Unless you've asked for a specific exception, everything you do at Sanctuary is owned by Sanctuary, so commercial side projects are a liability for everyone involved.
 
 ## Premium Fridays
 
