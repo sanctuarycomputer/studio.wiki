@@ -5,6 +5,7 @@
   - 12 Premium Fridays
   - Office Closed EOY
   - Sick Days
+  - Recovering from Injury
 - [Beta: Work from Home Allowance](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#beta-work-from-home-allowance)
 - [The Sanctuary Sabbatical](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#the-sanctuary-sabbatical)
 - [Profit Share](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#profit-share)
@@ -61,6 +62,15 @@ In addition to our 15 days PTO, and 12 extra long weekends, we also close the of
 ### Sick Days
 
 Sick Days aren't really tracked, but they need to be applied for on the same day. If you're sick more than a ~5 times a year, _go use your damn health insurance OK_!
+
+### Recovering from Injury
+
+We recognize that our work from home allowance has its limits for folks recovering an injury. Injuries suck, and we know that recovery is important!
+
+If you’re recovering an injury and decide to work, here’s what we recommend:
+1. Folks recovering an injury are encouraged to come in at least twice a week (if possible). Mondays are best, so that you can be present for sprint planning. These days are up to the individual and their client team(s), but we encourage them to be consistent (e.g., every Monday and Wednesdays).
+2. Folks recovering an injury are exempt from the 5 WFH day limit. They don’t need to use their “WFH” days, but they do need to keep their teams aware of when they’re not in the office.
+3. Obviously, same guidelines from our Work From Home Allowance applies! While we’re here to support you, it’s on you to make sure you’re constantly proactive, available, and engaged.
 
 ## Beta: Work from Home Allowance
 
