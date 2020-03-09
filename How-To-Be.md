@@ -1,7 +1,7 @@
 - [Gendered Language & Pronouns](https://github.com/sanctuarycomputer/studio/wiki/How-To-Be#gendered-language--pronouns)
 - [Prioritize Quality, then Efficiency](https://github.com/sanctuarycomputer/studio/wiki/How-To-Be#prioritize-quality-then-efficiency)
 - [How to Treat Clients](https://github.com/sanctuarycomputer/studio/wiki/How-To-Be#how-to-treat-clients)
-- Working from Home
+- [Working from Home](https://github.com/sanctuarycomputer/studio/wiki/How-To-Be#working-from-home)
 
 ## Gendered Language & Pronouns
 
