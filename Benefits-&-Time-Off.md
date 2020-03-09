@@ -78,7 +78,7 @@ If you’re recovering an injury and decide to work, here’s what we recommend:
 
 Sanctuary is not a remote company. We value spontaneous conversations, we solve problems by crowding around whiteboards, and we produce better work faster with a stronger mindshare.
 
-However - there are the occasional days when working from home is just better. Maybe you have a sore belly. Maybe you're waiting for someone to repair you fridge. Maybe you just need to focus. This is not remote work for digital nomads, it's for those times that making it into the office is just too hard.
+However - there are the occasional days when working from home is just better. Maybe you have a sore belly. Maybe you're waiting for someone to repair you fridge. Maybe you just need to focus. This is not remote work for digital nomads, it's for those times that making it into the office is just too hard. It's a responsibility, not a perk, and we expect people to treat it as such.
 
 So, we're launching a `beta` with **5 days allowance**. If it goes well, and everyone is cool about it, we'll keep it. It's an experiment.
 
