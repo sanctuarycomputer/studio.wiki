@@ -48,9 +48,9 @@ Working from home comes with a variety of challenges to be successful as a team.
 
 - Your day should mirror a regular work day, 1:1.
 - You're expected to be equally, if not more communicative than you would be in studio.
-- Your Slack presence (and green / yellow dot) is expected to be live for the full 8 you're working. If you need "deep work" or time for lunch, mark Slack as such, but do not close it.
-- Expect Slack calls whenever. We default to calls over messages, so be at your computer and attentive within your work hours.
-- Don't miss standup, sprint planning or retrospectives. These will be conducted over video calls.
-- When decisions are made on a call that effect your team, elect the individual who will summarize the output for the appropriate Slack channel.
+- Your Slack presence (and green / yellow dot) is expected to be live for the full 8 you're working. If you need "deep work" or time for lunch, mark Slack as such, but don't close it.
+- Default to Slack calls - you should expect Slack calls whenever. We default to calls over messages, so be at your computer and attentive within your work hours.
+- When decisions are made on a Slack call that effect your team, elect the individual who will document the output for the appropriate Slack channel.
+- Be present for standup, sprint planning or retrospectives. These will be conducted over video calls, using Google Hangouts in the cal invite.
 
 
