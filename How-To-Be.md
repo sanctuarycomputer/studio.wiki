@@ -1,6 +1,7 @@
 - [Gendered Language & Pronouns](https://github.com/sanctuarycomputer/studio/wiki/How-To-Be#gendered-language--pronouns)
 - [Prioritize Quality, then Efficiency](https://github.com/sanctuarycomputer/studio/wiki/How-To-Be#prioritize-quality-then-efficiency)
 - [How to Treat Clients](https://github.com/sanctuarycomputer/studio/wiki/How-To-Be#how-to-treat-clients)
+- Working from Home
 
 ## Gendered Language & Pronouns
 
@@ -40,4 +41,16 @@ Making that happen is not in fact magic: it's hard work. To pull this off, we mu
 **Note:** A client may first open their website on their phone, so it's important that our Mobile version has the same level of polish as desktop!
 
 ![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MURDER_MYSTERY/000256750008.jpg)
+
+## Working from Home
+
+Working from home comes with a variety of challenges to be successful as a team. Here's what's expected when you're working from home:
+
+- Your day should mirror a regular work day, 1:1.
+- You're expected to be equally, if not more communicative than you would be in studio.
+- Your Slack presence (and green / yellow dot) is expected to be live for the full 8 you're working. If you need "deep work" or time for lunch, mark Slack as such, but do not close it.
+- Expect Slack calls whenever. We default to calls over messages, so be at your computer and attentive within your work hours.
+- Don't miss standup, sprint planning or retrospectives. These will be conducted over video calls.
+- When decisions are made on a call that effect your team, elect the individual who will summarize the output for the appropriate Slack channel.
+
 
