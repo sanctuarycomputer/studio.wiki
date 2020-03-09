@@ -61,7 +61,9 @@ In addition to our 15 days PTO, and 12 extra long weekends, we also close the of
 
 ### Sick Days
 
-Sick Days aren't really tracked, but they need to be applied for on the same day. If you're sick more than a ~5 times a year, _go use your damn health insurance OK_!
+Formal "Sick Days" are filed in Justworks, and used exclusively for staying at home and recovering from illness. You should not be working on a Sick Day.
+
+If you have mild symptoms, and expect to stay home and work, you should file a [Work from Home](https://github.com/sanctuarycomputer/studio/wiki/Benefits-&-Time-Off#beta-work-from-home-allowance) day instead.
 
 ### Recovering from Injury
 
@@ -80,14 +82,9 @@ However - there are the occasional days when working from home is just better. M
 
 So, we're launching a `beta` with **5 days allowance**. If it goes well, and everyone is cool about it, we'll keep it. It's an experiment.
 
-When working from home:
-- You need to book it through your Justworks account
-- You must be on the same timezone as the Sanctuary
-- Before booking, make sure you don't have any in-person meetings already booked for that day
-- Ensure you have constant, reliable internet, fast enough for video calls and screen sharing
-- Ask someone in the studio to dial you in for standup, it's on you to organize this
-- Put in a normal, full 8 hour work day from the time you start
-- You're expected to be on Slack and people may call you
+To schedule a Work from Home day, make sure you don't have any in-person meetings that day, and simply book it on Justworks.
+
+[There's a guide to Working from Home over here.](https://github.com/sanctuarycomputer/studio/wiki/How-To-Be#working-from-home)
 
 ## The Sanctuary Sabbatical
 
