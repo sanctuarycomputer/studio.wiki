@@ -78,6 +78,8 @@ GROQ makes it easy to "combine records" using the `->` operator. It's super hand
 
 This query gets all `blogPost`s with a category who's slug is the word `react`, orders them in descending chronological order:
 ```js
+// Avoid using the -> operator. Read more for other alternatives
+
 const response = await Sanity.fetch(
   `*[
     _type == 'blogPost' 
@@ -104,6 +106,7 @@ However - when you "reshape" data, you're asking the Sanity servers to do more w
 
 This example shows a query that moves the `title` key inside an object called `"meta"`.
 ```js
+// Avoid this:
 const data = SanityClient.fetch(`*[type === 'blogPost']{
   "meta": {
     title: title
@@ -115,6 +118,7 @@ However, this means that Sanity's backend has to loop over every single record, 
 
 **Instead, reshape data on the client side.**
 ```js
+// Do this instead:
 const rawData = await SanityClient.fetch(`*[type === 'blogPost']{ 
   title 
 }`);
@@ -196,6 +200,7 @@ Plus! You can keep everything in redux and skip any documents you already have!
 
 Sanity queries are just strings, so you can interpolate values easily! For example, to find a blogPost that has been released at the current time:
 ```js
+// Avoid constantly changing values (like Date()s)
 const blogPost = SanityClient.fetch(`
   *[
     _type == 'blogPost' && 
