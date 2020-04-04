@@ -1,6 +1,7 @@
 - [Write an RFC](https://github.com/sanctuarycomputer/studio/wiki/Shipping-Code#write-an-rfc)
 - Build a Zenhub Board
 - Do Weekly Sprint Plans
+- [Sanity.io Best Practices]()
 - [Setup Automated Testing & Deployments](https://github.com/sanctuarycomputer/studio/wiki/Shipping-Code#setup-automated-testing--deployments)
 - [Complete the Launch Checklist](https://github.com/sanctuarycomputer/studio/wiki/Shipping-Code#complete-the-launch-checklist)
 - Handoff an Operator Manual
@@ -58,6 +59,179 @@ some ideas:
 ## Build a Zenhub Board
 
 TODO
+
+## Sanity.io Best Practices
+
+Almost every project we work on will need a CMS. We've used just every one on the planet, and nowadays we're recommending Sanity.io. Why? It's powerful, lightning fast, reasonably priced, and has some great import tools.
+
+However, with great power comes great responsibility. If you're not careful, it's possible to design a very slow, poorly performant set of queries that are really hard to untangle and fix. 
+
+A couple high level notes:
+- "Making JSON structures to send" (JSON serialization) is usually the slowest part of a backend server. Slim data is faster - this makes a noticeable difference.
+- Sanity uses a powerful cache called [Varnish](https://varnish-cache.org/) - which works great when you keep complexity low. We want to work with Sanity's cache as much as possible.
+
+Here's some guidelines to avoid that chaos.
+
+#### Avoid joins in queries
+
+GROQ makes it easy to "combine records" using the `->` operator. It's super handy - but probably the most dangerous part of GROQ. When used often, it will slow your queries to a crawl.
+
+This query gets all `blogPost`s with a category who's slug is the word `react`, orders them in descending chronological order:
+```
+const response = await Sanity.fetch(
+  `*[
+    _type == 'blogPost' 
+    && category->slug == 'react'
+  ] | order(_createdAt desc) {
+    title,
+    category->{slug},
+    "authors": authors[]->{ name, slug },
+  }`
+);
+```
+
+The problem here is that in addition to our `blogPost`, we're also side-loading the `category` and all of the `authors`, and then we're creating _more_ objects to send over HTTP.
+
+This is convenient! But it means whenever Sanity has to recreate this response, it needs to search through 3 different tables and organize all of that data into your custom shapes just to send it back!
+
+**Instead, prefer more small, simple requests over big complicated ones.**
+
+#### Avoid using GROQ to reshape data for convenience
+
+Sanity's GROQ query language allows you to take "raw" CMS data, and ask for it in specific shapes. Of course, that's rad. You can feed your data into React Components in exactly the most convenient shape you can think of.
+
+However - when you "reshape" data, you're asking the Sanity servers to do more work.
+
+This example shows a query that moves the `title` key inside an object called `"meta"`.
+```
+const data = SanityClient.fetch(`*[type === 'blogPost']{
+  "meta": {
+    title: title
+  }
+});
+```
+
+However, this means that Sanity's backend has to loop over every single record, and add an enclosing object. That means a) the request is slower, because Sanity has to do that, and b) the data sent over HTTP is bigger.
+
+**Instead, reshape data on the client side.**
+```
+const rawData = await SanityClient.fetch(`*[type === 'blogPost']{ 
+  title 
+}`);
+const data = rawData.map(blogPost => {
+  return {
+    meta: { title: blogPost.title }
+  }
+});
+```
+
+#### Prefer getDocument & stash Sanity documents in Redux
+
+The fastest way to get a document from Sanity (when you know it's ID) is to use `SanityClient.getDocument` or `SanityClient.getDocuments`. When you use that, you know you're getting all the data in each document. 
+
+So! **Keep full documents in redux so you only need to ask for it once.**
+```
+// Redux Action
+const fetchSanityDocumentByID = (id) => {
+  return (dispatch, getState) => {
+    const existingDocument = getState().sanityDocuments[id];
+    return dispatch({
+      type: 'FETCH_SANITY_DOCUMENT_BY_ID',
+      payload: existingDocument 
+        ? Promise.resolve(existingDocument)
+        : SanityClient.getDocument(id)
+    });
+  }
+}
+
+// sanityDocuments Reducer
+export default (state, action) => {
+  switch (action.type) {
+    case 'FETCH_SANITY_DOCUMENT_BY_ID_FULFILLED':
+      const newState = { ...state };
+      newState[action.payload._id] = action.payload;
+      return action.payload;
+    default:
+      return state;
+  }
+};
+```
+
+**Take steps to ensure you're only every loading something from Sanity once.**
+
+#### Load your "Main Doc" then "Dependencies" in two steps
+
+Ok - so we should avoid using the `->` operator. In that case, how do I load my relationship data?
+
+Well - you should think in terms of "main doc" > "dependencies".
+
+This query loads an author with the slug `sohee-lim`, and then includes all of Sohee's articles, and her editor in the same JSON.
+```
+const author = await Sanity.fetch(
+  `*[_type == 'author' && slug == 'sohee-lim'][0] {
+    "editor"->editor{...},
+    "articles"->articles[]{...}
+  }`
+);
+```
+
+This is slow, and hard for Sanity to cache (if any articles change, this payload breaks).
+
+Instead, do something like this (`ContainerBase` works great for this):
+```
+// Load the main document
+const author = await Sanity.fetch(
+  `*[_type == 'author' && slug == 'sohee-lim'][0]`
+);
+// Load all dependencies (but remember to check redux first!)
+const [editor, ...articles] = SanityClient.fetchDocuments(
+  [author.editor._ref, ...author.articles.map(a => a._ref)]
+);
+```
+**The second approach is much faster**, because Sanity will cache each document individually, and return them at lightning speed.
+
+Plus! You can keep everything in redux and skip any documents you already have!
+
+#### Never interpolate volatile values into queries
+
+Sanity queries are just strings, so you can interpolate values easily! For example, to find a blogPost that has been released at the current time:
+```
+const blogPost = SanityClient.fetch(`
+  *[
+    _type == 'blogPost' && 
+    slug == '${slug}' && 
+    releaseDate<'${(new Date()).toISOString()}')
+  ][0]
+`);
+```
+
+See the problem? **Sanity can only cache queries when their string is exactly same.** The above code changes _every millisecond_!
+
+Instead, you can do something like this:
+
+```
+const dateRoundedTo(minutes: number = 15, date: Date = new Date()): Date => {
+  const milliseconds = 1000 * 60 * minutes;
+  return new Date(
+    Math.round(date.getTime() / milliseconds) * milliseconds
+  );
+};
+
+const blogPost = SanityClient.fetch(`
+  *[
+    _type == 'blogPost' && 
+    slug == '${slug}' && 
+    releaseDate<'${dateRoundedTo(15).toISOString()}')
+  ][0]
+`);
+```
+
+This will mean that every timestamp in a 15 minute window will produce the exact same query string, and Sanity will only have to re-generate the response every 15 minutes.
+
+Note: for these cases, we recommend a 15 minute minimum, because Sanity's timestamp picker gives a 15 minute increment to the Editors.
+
+
+
 
 ## Setup Automated Testing & Deployments
 
