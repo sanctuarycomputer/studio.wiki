@@ -77,7 +77,7 @@ Here's some guidelines for making a _really_ fast Sanity.io app.
 GROQ makes it easy to "combine records" using the `->` operator. It's super handy - but probably the most dangerous part of GROQ. When used often, it will slow your queries to a crawl.
 
 This query gets all `blogPost`s with a category who's slug is the word `react`, orders them in descending chronological order:
-```
+```js
 const response = await Sanity.fetch(
   `*[
     _type == 'blogPost' 
@@ -103,7 +103,7 @@ Sanity's GROQ query language allows you to take "raw" CMS data, and ask for it i
 However - when you "reshape" data, you're asking the Sanity servers to do more work.
 
 This example shows a query that moves the `title` key inside an object called `"meta"`.
-```
+```js
 const data = SanityClient.fetch(`*[type === 'blogPost']{
   "meta": {
     title: title
@@ -114,7 +114,7 @@ const data = SanityClient.fetch(`*[type === 'blogPost']{
 However, this means that Sanity's backend has to loop over every single record, and add an enclosing object. That means a) the request is slower, because Sanity has to do that, and b) the data sent over HTTP is bigger.
 
 **Instead, reshape data on the client side.**
-```
+```js
 const rawData = await SanityClient.fetch(`*[type === 'blogPost']{ 
   title 
 }`);
@@ -130,7 +130,7 @@ const data = rawData.map(blogPost => {
 The fastest way to get a document from Sanity (when you know it's ID) is to use `SanityClient.getDocument` or `SanityClient.getDocuments`. When you use that, you know you're getting all the data in each document. 
 
 So! **Keep full documents in redux so you only need to ask for it once.**
-```
+```js
 // Redux Action
 const fetchSanityDocumentByID = (id) => {
   return (dispatch, getState) => {
@@ -166,7 +166,7 @@ Ok - so we should avoid using the `->` operator. In that case, how do I load my 
 Well - you should think in terms of "main doc" > "dependencies".
 
 This query loads an author with the slug `sohee-lim`, and then includes all of Sohee's articles, and her editor in the same JSON.
-```
+```js
 const author = await Sanity.fetch(
   `*[_type == 'author' && slug == 'sohee-lim'][0] {
     "editor"->editor{...},
@@ -178,7 +178,7 @@ const author = await Sanity.fetch(
 This is slow, and hard for Sanity to cache (if any articles change, this payload breaks).
 
 Instead, do something like this (`ContainerBase` works great for this):
-```
+```js
 // Load the main document
 const author = await Sanity.fetch(
   `*[_type == 'author' && slug == 'sohee-lim'][0]`
