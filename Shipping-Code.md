@@ -1,7 +1,7 @@
 - [Write an RFC](https://github.com/sanctuarycomputer/studio/wiki/Shipping-Code#write-an-rfc)
 - Build a Zenhub Board
 - Do Weekly Sprint Plans
-- [Sanity.io Best Practices]()
+- [Sanity.io Best Practices](https://github.com/sanctuarycomputer/studio/wiki/Shipping-Code#sanityio-best-practices)
 - [Setup Automated Testing & Deployments](https://github.com/sanctuarycomputer/studio/wiki/Shipping-Code#setup-automated-testing--deployments)
 - [Complete the Launch Checklist](https://github.com/sanctuarycomputer/studio/wiki/Shipping-Code#complete-the-launch-checklist)
 - Handoff an Operator Manual
