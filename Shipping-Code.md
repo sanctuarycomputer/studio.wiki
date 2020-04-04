@@ -192,7 +192,7 @@ const [editor, ...articles] = SanityClient.fetchDocuments(
 
 Plus! You can keep everything in redux and skip any documents you already have!
 
-#### Never interpolate volatile values into queries
+### Never interpolate volatile values into queries
 
 Sanity queries are just strings, so you can interpolate values easily! For example, to find a blogPost that has been released at the current time:
 ```
