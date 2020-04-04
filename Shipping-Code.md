@@ -70,7 +70,7 @@ A couple high level notes:
 - "Making JSON structures to send" (JSON serialization) is usually the slowest part of a backend server. Slim data is faster - this makes a noticeable difference.
 - Sanity uses a powerful cache called [Varnish](https://varnish-cache.org/) - which works great when you keep complexity low. We want to work with Sanity's cache as much as possible.
 
-Here's some guidelines to avoid that chaos.
+Here's some guidelines for making a _really_ fast Sanity.io app.
 
 ### Avoid joins in queries
 
