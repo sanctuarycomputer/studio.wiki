@@ -72,7 +72,7 @@ A couple high level notes:
 
 Here's some guidelines to avoid that chaos.
 
-#### Avoid joins in queries
+### Avoid joins in queries
 
 GROQ makes it easy to "combine records" using the `->` operator. It's super handy - but probably the most dangerous part of GROQ. When used often, it will slow your queries to a crawl.
 
@@ -96,7 +96,7 @@ This is convenient! But it means whenever Sanity has to recreate this response, 
 
 **Instead, prefer more small, simple requests over big complicated ones.**
 
-#### Avoid using GROQ to reshape data for convenience
+### Avoid using GROQ to reshape data for convenience
 
 Sanity's GROQ query language allows you to take "raw" CMS data, and ask for it in specific shapes. Of course, that's rad. You can feed your data into React Components in exactly the most convenient shape you can think of.
 
@@ -125,7 +125,7 @@ const data = rawData.map(blogPost => {
 });
 ```
 
-#### Prefer getDocument & stash Sanity documents in Redux
+### Prefer getDocument & stash Sanity documents in Redux
 
 The fastest way to get a document from Sanity (when you know it's ID) is to use `SanityClient.getDocument` or `SanityClient.getDocuments`. When you use that, you know you're getting all the data in each document. 
 
@@ -159,7 +159,7 @@ export default (state, action) => {
 
 **Take steps to ensure you're only every loading something from Sanity once.**
 
-#### Load your "Main Doc" then "Dependencies" in two steps
+### Load your "Main Doc" then "Dependencies" in two steps
 
 Ok - so we should avoid using the `->` operator. In that case, how do I load my relationship data?
 
@@ -230,8 +230,7 @@ This will mean that every timestamp in a 15 minute window will produce the exact
 
 Note: for these cases, we recommend a 15 minute minimum, because Sanity's timestamp picker gives a 15 minute increment to the Editors.
 
-
-
+**If you follow these guidelines to a T, you're going to have a really fast, snappy, organized Sanity.io app!**
 
 ## Setup Automated Testing & Deployments
 
