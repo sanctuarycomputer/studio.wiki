@@ -195,7 +195,7 @@ Plus! You can keep everything in redux and skip any documents you already have!
 ### Never interpolate volatile values into queries
 
 Sanity queries are just strings, so you can interpolate values easily! For example, to find a blogPost that has been released at the current time:
-```
+```js
 const blogPost = SanityClient.fetch(`
   *[
     _type == 'blogPost' && 
@@ -209,7 +209,7 @@ See the problem? **Sanity can only cache queries when their string is exactly sa
 
 Instead, you can do something like this:
 
-```
+```js
 const dateRoundedTo(minutes: number = 15, date: Date = new Date()): Date => {
   const milliseconds = 1000 * 60 * minutes;
   return new Date(
