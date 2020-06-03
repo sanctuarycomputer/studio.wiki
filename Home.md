@@ -34,9 +34,9 @@ At Sanctuary Computer, we work together to be better than the sum of our parts. 
 
 Every interaction is tuned for understanding - we're honest about the hard things that we can change, and positive about the those that we can not.
 
-This is a Sanctuary for creative people, and for that reason we provide a work environment that is flexible and free. We choose our own hours, provide time to work on side projects, and ruthlessly defend work-life balance. Our financials are transparent, and success in our bottom-line is distributed through a generous profit share program.
+This is a Sanctuary for creative people, and for that reason we provide a work environment that is flexible and free. We choose our own hours, provide time to work on side projects, and ruthlessly defend work-life balance. Our financials are transparent, and success in our bottom-line is distributed through a generous profit share program. We cover health insurance 100%, and work to give back to our community where we can.
 
-**We accept all genders, races, religions, ages, sexualities and backgrounds, and have a zero tolerance poicy for any conflicting behavior.**
+**We accept all genders, races, religions, ages, sexualities and backgrounds, and have a zero tolerance policy for any conflicting behavior.**
 
 We welcome anyone who's willing to do their part in making everyone feel safe, and building an open, welcoming and caring place of work.
 
