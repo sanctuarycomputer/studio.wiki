@@ -79,10 +79,10 @@ In the spirit of [Yvon Chouinard's "Let My People Go Surfing"](https://www.patag
 
 ## Lunch, Jury Duty and other Absences
 
-We're not strict on any of this stuff, but given we charge our clients time and materials based on an 8 hour day, it's important to define a couple things:
+We're not strict on any of this stuff, but given we charge our clients time and materials based on an 8 hour day, it's your own responsibility to ensure you do 8 billable hours of work. What that means is:
 
-- Lunch is 30 minutes, give or take. If you want to have the occasional long lunch with an old pal from your highschool lacrosse team or something, that's fine, but note that you're expected to stay long to make up the time in those cases.
-- Jury Duty is part of living in these United States, so do it. It's paid, but let us know if it's going to be more than 2 full days. It usually involves a lot of waiting around, so please bring your laptop and be available for communication / PR reviews, etc.
-- Given our 11am start time and great work/life balance, we prefer that doctor / dentist / other absences are organized before work, when possible. Of course, we get it's hard to do that, so just do your best.
+- We kinda just factor in a 30 minute lunch inside of those 8 hours, but we feel billing a client for a 2 hour catchup with an old friend is unethical business. If you wanna take a long lunch, that's fine! Just be sure to note to the person tracking your hours that you do not do a full 8 hours that day.
+- The same applies for doctor / dentist / other absences. It's not ethical to our clients to bill for this time, so please make sure your time tracker properly records this. Our 11am start time is designed for morning life admin, but of course we understand it's not always possible to get everything done in that window, so just track your time fairly!
+- Jury Duty is part of living in these United States, so please attend it! Sanctuary pays for days attending jury duty, but let us know if it's going to be more than 2 full days so we can plan accordingly (and again, record that with the person tracking your hours, we can't bill clients for it!). It usually involves a lot of waiting around, so it's super helpful for your team if you can check your phone from time to time for communication / PR reviews, etc.
 
 ![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/IMG_0908.JPG)
