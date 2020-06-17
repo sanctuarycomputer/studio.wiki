@@ -79,7 +79,7 @@ In the spirit of [Yvon Chouinard's "Let My People Go Surfing"](https://www.patag
 
 ## Lunch, Jury Duty and other Absences
 
-We're not strict on any of this stuff, but given we charge our clients time and materials based on an 8 hour day, it's your own responsibility to ensure you do 8 billable hours of work. What that means is:
+We're not strict on any of this stuff, but given we charge our clients time and materials based on an 8 hour day, it's your own responsibility to ensure absences are recorded when tracking your hours. What that means is:
 
 - We kinda just factor in a 30 minute lunch inside of those 8 hours, but we feel billing a client for a 2 hour catchup with an old friend is unethical business. If you wanna take a long lunch, that's fine! Just be sure to note to the person tracking your hours that you do not do a full 8 hours that day.
 - The same applies for doctor / dentist / other absences. It's not ethical to our clients to bill for this time, so please make sure your time tracker properly records this. Our 11am start time is designed for morning life admin, but of course we understand it's not always possible to get everything done in that window, so just track your time fairly!
