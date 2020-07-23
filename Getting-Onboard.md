@@ -38,6 +38,8 @@ To get up and running on the admin side, you'll need the following:
 - Access to our Twist team
 - Access to our Notion
 - An invitation to our payroll provider, [Justworks](https://justworks.com/)
+- Access to our 1Password account
+- Optional: Access to tandem.chat
 - A Harvest / Forecast account
 - An invite to our [Figma](https://www.figma.com/)
 - A google calendar subscription to our Justworks Calendar:
