@@ -35,19 +35,17 @@ To get up and running on the admin side, you'll need the following:
 - A `@sanctuary.computer` email address
 - An understanding of [Git Flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 - A signed Employment Contract (or Contractor Agreement and IP Assignment contract for freelancers)
+- Access to our Twist team
+- Access to our Notion
+- An invitation to our payroll provider, [Justworks](https://justworks.com/)
 - A Harvest / Forecast account
 - An invite to our [Figma](https://www.figma.com/)
-- A [Sketch](https://www.sketchapp.com) License (if you don't have one!)
-- An invitation to our Slack channel
-- An invitation to our payroll provider, [Justworks](https://justworks.com/)
-- A key to the building
-- Access to our studio's smart lock
 - A google calendar subscription to our Justworks Calendar:
     - Go to calendar.google.com
     - Select your Sanctuary Google Account
     - Under "Other Calendars" press the `+` Icon
     - Select "From URL", and enter `https://secure.justworks.com/calendar/ical/c74fc262d9e78e30d4a17a5ce901bad5`
-- Click the invitation to our [group WhatsApp chat](https://chat.whatsapp.com/G7V10EYOa3AHWkMrMHLL8a)
+- Optional: Click the invitation to our [group WhatsApp chat](https://chat.whatsapp.com/G7V10EYOa3AHWkMrMHLL8a)
 - Access to our [Github Organization](https://github.com/sanctuarycomputer)
 - A [Zenhub](https://www.zenhub.com) License
 
