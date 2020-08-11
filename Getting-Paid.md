@@ -2,6 +2,7 @@
   - Salary Bands
   - Skill Tree
   - Salary Cap
+- [How We Pay Interns](https://github.com/sanctuarycomputer/studio/wiki/Getting-Paid#how-we-pay-interns)
 - [Profit Share](https://github.com/sanctuarycomputer/studio/wiki/Getting-Paid#profit-share)
 - [Some Tips](https://github.com/sanctuarycomputer/studio/wiki/Getting-Paid#some-tips)
 
@@ -48,6 +49,10 @@ While this sounds a bit corporate, it actually comes from a place of egalitarian
 - [Our skill tree is here](https://docs.google.com/spreadsheets/d/1kXiPoqZ7Mi4M3O2LlQOdglI_sCfSnXZopqY798q5PJ0/edit?usp=sharing) 
 
 ![Neon](https://raw.githubusercontent.com/sanctuarycomputer/studio/master/GRAPHICS/LIFE_AND_TIMES/MISC/83590002.JPG)
+
+## How We Pay Interns
+
+Sanctuary Computer and fam pays interns a day rate of $160 USD, and generally employ interns with the intention of bringing them up into a fulltime role.
 
 ## Profit Share
 
