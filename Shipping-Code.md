@@ -527,6 +527,7 @@ Lighthouse too see where you can improve the initial paint, and therefore
 the page ranking?
 - [ ] **SEO & Google Webmaster Tools:** Have you registered & optimized your 
 project with Google Webmaster Tools? Do you have a crawlable site map?
+- [ ] Add a ChecklyHQ monitor to the site, and any custom APIs you have built
 
 ## Handoff an Operator Manual
 
